@@ -5,5 +5,7 @@ Version 2.0:
 
 https://www.apache.org/licenses/LICENSE-2.0
 
+The full text is in [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt).
+
 The validator and schema are vendored byte-identically from
 `dev/contracts/seed-repo/`; do not edit them here.

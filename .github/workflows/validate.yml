@@ -22,6 +22,10 @@ jobs:
         run: node scripts/validate.mjs --repo . --product health
       - name: Check the vendored validator was not edited
         run: node scripts/validate.mjs --check-checksum --repo .
+      - name: Verify the pinned IPS extract
+        run: (cd terminology/snomed-ips/2024-12 && sha256sum -c SHA256SUMS)
+      - name: Audit SNOMED codes against the pinned IPS extract
+        run: python3 scripts/audit_ips.py terminology/snomed-ips/2024-12 packs/neuronection/health-core-catalog --out /tmp/COVERAGE.md
 
   gitleaks:
     runs-on: ubuntu-latest

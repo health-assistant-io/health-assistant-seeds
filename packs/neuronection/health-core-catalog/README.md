@@ -102,10 +102,14 @@ The pack is audited against the pinned **SNOMED IPS Terminology 2024-12**
 extract (19,697 concepts) in the repository lane. Every SNOMED code was checked
 for membership, active status and FSN/PT:
 
-- **29 anatomy codes** were remapped to the IPS concept that denotes the item
+- **37 anatomy codes** were remapped to the IPS concept that denotes the item
   (head, throat, thyroid, heart, lungs, abdomen, kidneys, large intestine, upper
-  and lower back, shoulders, arms, hands, legs, ankles, the seven body systems
-  and musculoskeletal system).
+  and lower back, shoulders, arms, hands, elbows, wrists, legs, hips, knees,
+  ankles and the seven body systems). Joint items use a
+  joint concept: `Elbow joint structure`, `Knee joint structure`, the left/right
+  hip joint structures, `Joint structure of wrist region`, `Ankle joint
+  structure` and `Shoulder joint structure`. `Abdomen` uses the preferred
+  `Abdomen` concept (`818983003`), not `Entire abdomen`.
 - **6 codes were removed** because no IPS concept denotes the item: the
   `whole-body` anatomy code and the five specialty codes (`Neurology`,
   `Ophthalmology`, `Gastroenterology`, `Dermatology`, `General Practice`). The
@@ -113,9 +117,12 @@ for membership, active status and FSN/PT:
 - **The four biomarker states** (`Detected`, `Not detected`, `Present`,
   `Absent`) were retained with their existing IPS codes and attribution.
 
-The final pack carries **57 SNOMED references (48 unique codes)**; all are
-present and active in the extract and none denotes a different concept. The
-generated report is
+The final pack carries **57 SNOMED references (49 unique codes)**. Every code is
+present and active in the extract, and the audit's term, class and laterality
+checks pass; the matched term and basis are recorded in the generated report.
+The audit runs a negative self-test (a joint item on a region concept and an
+`Entire abdomen` for `Abdomen` must be `map`; an absent code must be `remove`)
+and is also wired into CI. The generated report is
 [`terminology/snomed-ips/2024-12/COVERAGE.md`](../../../terminology/snomed-ips/2024-12/COVERAGE.md).
 Re-run the audit after any SNOMED change:
 

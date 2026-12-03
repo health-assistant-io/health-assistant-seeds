@@ -42,6 +42,9 @@ repo change:
 ├── LICENSE                 # repository docs/tooling (Apache-2.0)
 ├── LICENSE-CODE            # Apache-2.0
 ├── LICENSE-DATA            # default pack licence (CC-BY-4.0)
+├── LICENSES/
+│   ├── Apache-2.0.txt      # full Apache-2.0 text
+│   └── CC-BY-4.0.txt       # full CC BY 4.0 text
 ├── NOTICE                  # repository-level attribution
 ├── seed-repo.json          # REQUIRED root index (discovery + digests)
 ├── docs/

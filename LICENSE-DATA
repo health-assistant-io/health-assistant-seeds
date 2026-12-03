@@ -5,6 +5,8 @@ Pack data in this repository is licensed under the Creative Commons Attribution
 
 https://creativecommons.org/licenses/by/4.0/
 
+The full text is in [`LICENSES/CC-BY-4.0.txt`](LICENSES/CC-BY-4.0.txt).
+
 Each pack's `manifest.json` `license` field is authoritative. Attribution:
 Neuronection, https://neuronection.com.
 

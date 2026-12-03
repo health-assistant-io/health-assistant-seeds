@@ -289,7 +289,7 @@
       "name": "Abdomen",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "302553009",
+      "standard_code": "818983003",
       "description": "The part of the body between the chest and pelvis",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -586,7 +586,7 @@
       "name": "Elbow (Left)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "127949000",
+      "standard_code": "16953009",
       "description": "The left elbow joint",
       "display": {
         "map": {
@@ -608,7 +608,7 @@
       "name": "Elbow (Right)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "127949000",
+      "standard_code": "16953009",
       "description": "The right elbow joint",
       "display": {
         "map": {
@@ -630,7 +630,7 @@
       "name": "Wrist (Left)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "8205005",
+      "standard_code": "699026005",
       "description": "The left wrist joint",
       "display": {
         "map": {
@@ -652,7 +652,7 @@
       "name": "Wrist (Right)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "8205005",
+      "standard_code": "699026005",
       "description": "The right wrist joint",
       "display": {
         "map": {
@@ -696,7 +696,7 @@
       "name": "Hip (Left)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "29836001",
+      "standard_code": "362907004",
       "description": "The left hip joint",
       "display": {
         "map": {
@@ -718,7 +718,7 @@
       "name": "Hip (Right)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "29836001",
+      "standard_code": "362908009",
       "description": "The right hip joint",
       "display": {
         "map": {
@@ -762,7 +762,7 @@
       "name": "Knee (Left)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "72696002",
+      "standard_code": "49076000",
       "description": "The left knee joint",
       "display": {
         "map": {
@@ -784,7 +784,7 @@
       "name": "Knee (Right)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "72696002",
+      "standard_code": "49076000",
       "description": "The right knee joint",
       "display": {
         "map": {

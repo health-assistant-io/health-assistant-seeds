@@ -9,7 +9,9 @@ Two licences are in play and must not be conflated:
    an attributed mapping on our item; the pack never reproduces a third-party
    record, hierarchy or extract. The pack licence is not a relicense.
 
-The repository's docs and tooling are Apache-2.0 (`LICENSE-CODE`).
+The repository's docs and tooling are Apache-2.0 (`LICENSE-CODE`; full text in
+`LICENSES/Apache-2.0.txt`). Pack data is CC-BY-4.0 (`LICENSE-DATA`; full text in
+`LICENSES/CC-BY-4.0.txt`).
 
 ## Allowed pack-manifest licences
 

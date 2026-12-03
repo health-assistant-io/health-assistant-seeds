@@ -18,8 +18,9 @@ repository content.
 > `terminology/snomed-ips/2024-12/COVERAGE.md`.
 >
 > The SNOMED IPS Terminology lane is pinned to **release 2024-12** (CC BY 4.0).
-> The unmodified extract is present in the lane; the pack audit reports zero
-> SNOMED codes outside the extract and zero wrong FSNs.
+> The unmodified extract is present in the lane; the audit checks every code for
+> membership, active status, preferred PT/FSN, class and laterality, and records
+> the matched term in `terminology/snomed-ips/2024-12/COVERAGE.md`.
 
 ## Packs
 
