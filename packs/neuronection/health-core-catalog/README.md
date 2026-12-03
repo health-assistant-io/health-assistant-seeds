@@ -6,7 +6,7 @@ rows) and published as one digest-pinned pack.
 
 - Publisher: `neuronection`
 - Pack id: `health-core-catalog`
-- Version: `1.0.0`
+- Version: `1.0.1`
 - Role: `catalog` (system scope, priority 0)
 - Licence: `CC-BY-4.0` (our content only; see `NOTICE`)
 - Formats: all 12 health item formats (v1)
@@ -42,9 +42,9 @@ item (`coding_system`/`system` + `code` + `attribution`); the pack never
 contains a copied third-party record, extract or hierarchy. Our names,
 descriptions, seed keys and relationships remain ours under `CC-BY-4.0`.
 
-- **SNOMED IPS Terminology 2026-11** — CC BY 4.0, attribution
+- **SNOMED IPS Terminology 2024-12** — CC BY 4.0, attribution
   `SNOMED International`. The unmodified release is a repository lane asset
-  (`terminology/snomed-ips/2026-11/`), never a pack item.
+  (`terminology/snomed-ips/2024-12/`), never a pack item.
 - **LOINC** — Regenstrief Institute; 10 biomarker codes. The four former `LP…`
   panel identities are dropped, so no LOINC part code is a concept identity.
 - **ICD-10-CM** — CDC/NCHS; all 57 diagnosis entries use `icd10cm` with the CM
@@ -73,9 +73,12 @@ recorded in `THIRD-PARTY-NOTICES` rather than forced into a false SPDX value
   and MAxO as attributed systems. No open-ontology code is invented; the
   catalog carries none that the source does not already have.
 - **Attributed licensed terms.** The four SNOMED biomarker-state displays
-  (`Detected`, `Not detected`, `Present`, `Absent`) and the seven specialty
-  names carry the IPS `SNOMED International` attribution. Every anatomy item
-  and every coded specialty also carries it; descriptions stay our own.
+  (`Detected`, `Not detected`, `Present`, `Absent`) and every coded anatomy item
+  carry the IPS `SNOMED International` attribution. Descriptions stay our own.
+  The five specialty concepts whose codes are not in the IPS extract
+  (`Neurology`, `Ophthalmology`, `Gastroenterology`, `Dermatology`,
+  `General Practice`) are now uncoded: the specialty names remain our content and
+  no code is left behind.
 - **Duplicate `394812008`.** The pre-existing catalog used `394812008` on both
   `concept:pulmonology` and `concept:endocrinology`. A live SNOMED CT lookup
   resolves that code to “Dental medicine specialties” (inactive), so it is not
@@ -93,17 +96,34 @@ recorded in `THIRD-PARTY-NOTICES` rather than forced into a false SPDX value
   projection is generated from the named collections; see
   `docs/formats/index.md`.
 
-## Pending: IPS extract coverage
+## IPS extract coverage
 
-The SNOMED IPS Terminology 2026-11 extract is behind SNOMED International's
-registration form and is **not downloaded** into the terminology lane yet.
-Therefore the code→PT/FSN coverage report (membership of every published code
-in the pinned extract) is **pending** and is not fabricated. The pack carries
-the existing codes as attributed mappings and does not claim extract
-membership. The duplicate `394812008` was resolved from a live International
-Edition lookup as described above; all other code→term matches await the pinned
-IPS extract. When the owner adds the extract, re-run the repository validator
-and record the coverage result in the same change.
+The pack is audited against the pinned **SNOMED IPS Terminology 2024-12**
+extract (19,697 concepts) in the repository lane. Every SNOMED code was checked
+for membership, active status and FSN/PT:
+
+- **29 anatomy codes** were remapped to the IPS concept that denotes the item
+  (head, throat, thyroid, heart, lungs, abdomen, kidneys, large intestine, upper
+  and lower back, shoulders, arms, hands, legs, ankles, the seven body systems
+  and musculoskeletal system).
+- **6 codes were removed** because no IPS concept denotes the item: the
+  `whole-body` anatomy code and the five specialty codes (`Neurology`,
+  `Ophthalmology`, `Gastroenterology`, `Dermatology`, `General Practice`). The
+  items and their names/seed keys remain ours; a code is only an attribute.
+- **The four biomarker states** (`Detected`, `Not detected`, `Present`,
+  `Absent`) were retained with their existing IPS codes and attribution.
+
+The final pack carries **57 SNOMED references (48 unique codes)**; all are
+present and active in the extract and none denotes a different concept. The
+generated report is
+[`terminology/snomed-ips/2024-12/COVERAGE.md`](../../../terminology/snomed-ips/2024-12/COVERAGE.md).
+Re-run the audit after any SNOMED change:
+
+```bash
+python3 scripts/audit_ips.py \
+  /path/to/SnomedCT_IPSTerminologyRelease_PRODUCTION_20241216T120000Z \
+  packs/neuronection/health-core-catalog
+```
 
 ## Validate
 

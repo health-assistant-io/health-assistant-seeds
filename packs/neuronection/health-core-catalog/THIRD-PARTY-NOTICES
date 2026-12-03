@@ -12,12 +12,14 @@ systems below whose terms are not expressible in that allowlist (LOINC,
 ICD-10-CM, CVX, CDC lists) are recorded here, as required by
 `docs/licensing.md`; they are not forced into a false SPDX value.
 
-1. SNOMED IPS Terminology — release 2026-11
+1. SNOMED IPS Terminology — release 2024-12
    Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
    https://creativecommons.org/licenses/by/4.0/
    Attribution: SNOMED International.
+   Release package: SnomedCT_IPSTerminologyRelease_PRODUCTION_20241216T120000Z
+   (content effective 2024-07-01; RF2 SNAPSHOT).
    Terms may be reproduced with attribution. The unmodified release is a
-   repository lane asset (`terminology/snomed-ips/2026-11/`), not a pack file.
+   repository lane asset (`terminology/snomed-ips/2024-12/`), not a pack file.
    No SNOMED or IPS mark, logo or implied endorsement. The written confirmation
    of the licence is kept in the private ops record.
 

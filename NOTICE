@@ -9,15 +9,18 @@ Licence summary
 - Third-party terminology keeps its own terms and attribution. The pack licence
   does not relicense it.
 
-SNOMED IPS Terminology — release 2026-11
+SNOMED IPS Terminology — release 2024-12
 - Product: SNOMED International Patient Summary (IPS) Terminology.
+- Release package: SnomedCT_IPSTerminologyRelease_PRODUCTION_20241216T120000Z
+  (content effective 2024-07-01; RF2 SNAPSHOT).
 - Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
   https://creativecommons.org/licenses/by/4.0/
 - Attribution: SNOMED International.
 - The unmodified release is a repository lane asset at
-  terminology/snomed-ips/2026-11/, not a seed pack. It is never installed and
+  terminology/snomed-ips/2024-12/, not a seed pack. It is never installed and
   never merged into a pack's item files. Terms may be reproduced with
   attribution; codes are attributed mappings on our items.
+- Integrity is recorded in terminology/snomed-ips/2024-12/SHA256SUMS.
 - No SNOMED or IPS marks or logos, and no implied endorsement. The written
   confirmation of the licence is kept in the private ops record.
 

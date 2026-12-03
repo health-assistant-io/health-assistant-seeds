@@ -17,11 +17,7 @@
       "slug": "whole-body",
       "name": "Whole Body",
       "class_concept_slug": "region",
-      "standard_system": "snomed",
-      "standard_code": "38266002",
-      "description": "The entire human body",
-      "system": "http://snomed.info/sct",
-      "attribution": "SNOMED International"
+      "description": "The entire human body"
     },
     {
       "seed_key": "anatomy:head",
@@ -29,7 +25,7 @@
       "name": "Head",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "302553009",
+      "standard_code": "69536005",
       "description": "The upper part of the human body containing the brain, eyes, ears, nose, and mouth",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -172,7 +168,7 @@
       "name": "Throat",
       "class_concept_slug": "organ",
       "standard_system": "snomed",
-      "standard_code": "54016002",
+      "standard_code": "716151000",
       "description": "The passage from the mouth to the stomach or lungs",
       "display": {
         "map": {
@@ -194,7 +190,7 @@
       "name": "Thyroid",
       "class_concept_slug": "organ",
       "standard_system": "snomed",
-      "standard_code": "69105007",
+      "standard_code": "69748006",
       "description": "A butterfly-shaped endocrine gland in the neck",
       "display": {
         "map": {
@@ -227,7 +223,7 @@
       "name": "Heart",
       "class_concept_slug": "organ",
       "standard_system": "snomed",
-      "standard_code": "80248007",
+      "standard_code": "80891009",
       "description": "The muscular organ that pumps blood through the circulatory system",
       "display": {
         "map": {
@@ -249,7 +245,7 @@
       "name": "Left Lung",
       "class_concept_slug": "organ",
       "standard_system": "snomed",
-      "standard_code": "113276009",
+      "standard_code": "44029006",
       "description": "The left organ of respiration",
       "display": {
         "map": {
@@ -271,7 +267,7 @@
       "name": "Right Lung",
       "class_concept_slug": "organ",
       "standard_system": "snomed",
-      "standard_code": "113275008",
+      "standard_code": "3341006",
       "description": "The right organ of respiration",
       "display": {
         "map": {
@@ -293,7 +289,7 @@
       "name": "Abdomen",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "113345001",
+      "standard_code": "302553009",
       "description": "The part of the body between the chest and pelvis",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -392,7 +388,7 @@
       "name": "Left Kidney",
       "class_concept_slug": "organ",
       "standard_system": "snomed",
-      "standard_code": "18633005",
+      "standard_code": "18639004",
       "description": "The left organ that filters blood and produces urine",
       "display": {
         "map": {
@@ -414,7 +410,7 @@
       "name": "Right Kidney",
       "class_concept_slug": "organ",
       "standard_system": "snomed",
-      "standard_code": "125603004",
+      "standard_code": "9846003",
       "description": "The right organ that filters blood and produces urine",
       "display": {
         "map": {
@@ -458,7 +454,7 @@
       "name": "Large Intestine",
       "class_concept_slug": "organ",
       "standard_system": "snomed",
-      "standard_code": "71854001",
+      "standard_code": "14742008",
       "description": "The tube where water is absorbed and waste is formed",
       "display": {
         "map": {
@@ -502,7 +498,7 @@
       "name": "Upper Back",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "421060004",
+      "standard_code": "304037003",
       "description": "The upper posterior region of the torso",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -513,7 +509,7 @@
       "name": "Lower Back",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "442087000",
+      "standard_code": "52612000",
       "description": "The lower posterior region of the torso",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -524,7 +520,7 @@
       "name": "Shoulder (Left)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "91083009",
+      "standard_code": "85537004",
       "description": "The left shoulder joint",
       "display": {
         "map": {
@@ -546,7 +542,7 @@
       "name": "Shoulder (Right)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "91083009",
+      "standard_code": "85537004",
       "description": "The right shoulder joint",
       "display": {
         "map": {
@@ -568,7 +564,7 @@
       "name": "Arm (Left)",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "40983000",
+      "standard_code": "53120007",
       "description": "The left upper limb",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -579,7 +575,7 @@
       "name": "Arm (Right)",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "40983000",
+      "standard_code": "53120007",
       "description": "The right upper limb",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -678,7 +674,7 @@
       "name": "Hand (Left)",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "85537004",
+      "standard_code": "85562004",
       "description": "The left hand",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -689,7 +685,7 @@
       "name": "Hand (Right)",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "85537004",
+      "standard_code": "85562004",
       "description": "The right hand",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -744,7 +740,7 @@
       "name": "Leg (Left)",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "30021000",
+      "standard_code": "32153003",
       "description": "The left lower limb",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -755,7 +751,7 @@
       "name": "Leg (Right)",
       "class_concept_slug": "region",
       "standard_system": "snomed",
-      "standard_code": "30021000",
+      "standard_code": "62175007",
       "description": "The right lower limb",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -810,7 +806,7 @@
       "name": "Ankle (Left)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "34202007",
+      "standard_code": "70258002",
       "description": "The left ankle joint",
       "display": {
         "map": {
@@ -832,7 +828,7 @@
       "name": "Ankle (Right)",
       "class_concept_slug": "joint",
       "standard_system": "snomed",
-      "standard_code": "34202007",
+      "standard_code": "70258002",
       "description": "The right ankle joint",
       "display": {
         "map": {
@@ -876,7 +872,7 @@
       "name": "Cardiovascular System",
       "class_concept_slug": "system",
       "standard_system": "snomed",
-      "standard_code": "49801001",
+      "standard_code": "113257007",
       "description": "The system that circulates blood through the body",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -887,7 +883,7 @@
       "name": "Respiratory System",
       "class_concept_slug": "system",
       "standard_system": "snomed",
-      "standard_code": "422935000",
+      "standard_code": "20139000",
       "description": "The system responsible for gas exchange",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -898,7 +894,7 @@
       "name": "Digestive System",
       "class_concept_slug": "system",
       "standard_system": "snomed",
-      "standard_code": "86317004",
+      "standard_code": "86762007",
       "description": "The system that processes food",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -909,7 +905,7 @@
       "name": "Nervous System",
       "class_concept_slug": "system",
       "standard_system": "snomed",
-      "standard_code": "278819000",
+      "standard_code": "25087005",
       "description": "The system that controls bodily functions via electrical signals",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -920,7 +916,7 @@
       "name": "Endocrine System",
       "class_concept_slug": "system",
       "standard_system": "snomed",
-      "standard_code": "278820005",
+      "standard_code": "113331007",
       "description": "The system of glands that produce hormones",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -931,7 +927,7 @@
       "name": "Urinary System",
       "class_concept_slug": "system",
       "standard_system": "snomed",
-      "standard_code": "278851008",
+      "standard_code": "122489005",
       "description": "The system that produces and excretes urine",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"
@@ -942,7 +938,7 @@
       "name": "Musculoskeletal System",
       "class_concept_slug": "system",
       "standard_system": "snomed",
-      "standard_code": "32849002",
+      "standard_code": "26107004",
       "description": "The system of muscles and bones that provides structure and movement",
       "system": "http://snomed.info/sct",
       "attribution": "SNOMED International"

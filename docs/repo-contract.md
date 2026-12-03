@@ -59,7 +59,7 @@ repo change:
 ├── rules/
 │   └── health.json         # synced per-product rule table
 ├── terminology/
-│   └── snomed-ips/2026-11/ # pinned IPS lane (not a pack)
+│   └── snomed-ips/2024-12/ # pinned IPS lane (not a pack)
 └── packs/
     └── <publisher>/<pack>/
         ├── manifest.json   # REQUIRED family seed-pack manifest

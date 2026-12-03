@@ -36,7 +36,7 @@ published.
 
 | System | Licence | Attribution | How it appears |
 |---|---|---|---|
-| SNOMED IPS Terminology 2026-11 | CC BY 4.0 | SNOMED International | Codes + terms as attributed mappings; the unmodified release is the repo lane asset `terminology/snomed-ips/2026-11/` |
+| SNOMED IPS Terminology 2024-12 | CC BY 4.0 | SNOMED International | Codes + terms as attributed mappings; the unmodified release is the repo lane asset `terminology/snomed-ips/2024-12/` |
 | LOINC | LOINC License (Regenstrief) | Regenstrief Institute | Codes as attributed mappings; no field/name changes; LP codes only inside their LOINC terms; display name with any extracted code |
 | ICD-10-CM | CMS/NCHS public domain + CDC conditions | CDC/NCHS | Codes as attributed mappings; FHIR system `http://hl7.org/fhir/sid/icd-10-cm`; labelled per item |
 | CVX | CDC public domain + CDC conditions | CDC | Codes as attributed mappings on vaccine items |
@@ -45,10 +45,11 @@ published.
 
 ### SNOMED: IPS, not the International Edition or the GPS
 
-The pinned source is the **SNOMED IPS Terminology, release 2026-11**, under
-**CC BY 4.0** (>8k terms, hierarchy, adaptation permitted with attribution).
-Terms may be used **with attribution**; the attribution value is
-`SNOMED International`.
+The pinned source is the **SNOMED IPS Terminology, release 2024-12**
+(`SnomedCT_IPSTerminologyRelease_PRODUCTION_20241216T120000Z`, content effective
+2024-07-01), under **CC BY 4.0** (19,697 concepts, hierarchy, adaptation
+permitted with attribution). Terms may be used **with attribution**; the
+attribution value is `SNOMED International`.
 
 - The **SNOMED CT International Edition** and its derivatives are not
   redistributable outside the Affiliate/sub-licence chain; they never enter a
@@ -79,8 +80,9 @@ terms may be used with attribution.
 "Register your use" is a request, not a CC condition. The owner keeps a
 **redacted** confirmation (date, release) in the private ops record; the form
 asks for name/email/organisation, which must not be published. The licence page
-is archived by URL + date + sha. The IPS release archive is downloaded by the
-owner from SNOMED International and committed unmodified with its sha256.
+is archived by URL + date + sha. The IPS release package is committed
+unmodified in its lane and its package files are pinned by
+`terminology/snomed-ips/2024-12/SHA256SUMS`.
 
 ### LOINC
 

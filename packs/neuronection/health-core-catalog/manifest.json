@@ -1,17 +1,17 @@
 {
   "id": "health-core-catalog",
   "schema_version": "1.0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "role": "catalog",
   "license": "CC-BY-4.0",
   "scope": "system",
   "priority": 0,
   "min_app_version": "0.12.2",
-  "description": "Curated Health Assistant catalog: 12 formats covering concepts, diseases, medications, vaccines, allergies, clinical event types, anatomy, biomarker states/definitions/panels, graph edges and the OMB picklist. Third-party codes are attributed mappings; no ATC, UMLS or WHO ICD-10.",
+  "description": "Curated Health Assistant catalog: 12 formats covering concepts, diseases, medications, vaccines, allergies, clinical event types, anatomy, biomarker states/definitions/panels, graph edges and the OMB picklist. Third-party codes are attributed mappings audited against SNOMED IPS 2024-12; no ATC, UMLS or WHO ICD-10.",
   "item_files": [
     {
       "path": "items/concepts/concepts.json",
-      "sha256": "e577387f459e84ca9690b1063b765628519eec9f26488f2137d1310b0fca5358"
+      "sha256": "cf9a8e436488fe9751ac9016355c851282190efb63463b6ecc77c86b6911d6e0"
     },
     {
       "path": "items/diseases/diseases.json",
@@ -35,7 +35,7 @@
     },
     {
       "path": "items/anatomy_structures/anatomy_structures.json",
-      "sha256": "b25536c81d25c81afccb6e46ca86f46fbd852981c49ab4b4090e390730b00796"
+      "sha256": "330fa99cb7a44e9b4fa731d617d5565cb4ffbd418dc22a41185c05a5fb927b50"
     },
     {
       "path": "items/biomarker_states/biomarker_states.json",
@@ -61,11 +61,11 @@
   "notices": [
     {
       "path": "NOTICE",
-      "sha256": "c1e55b659fb0afa8818456b54506d9af8ba4e903ac5a72bc70649b3f4bc20c39"
+      "sha256": "297237275d57033e4f53e24bc1c53f50973d6624f668622098abb72dfdcb2e7d"
     },
     {
       "path": "THIRD-PARTY-NOTICES",
-      "sha256": "2e837528c8993e475170b31f00a256f79712951ac03d73faa91ec6e5f713fe33"
+      "sha256": "7acfa9eca72140d758a4c29a660dd625df630e035070e915cad80dede226b2a8"
     }
   ],
   "third_party": [

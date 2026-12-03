@@ -17,9 +17,9 @@ and attribution. The per-system notices travel in THIRD-PARTY-NOTICES.
 Third-party terminology referenced by the catalog (carried as attributed
 mappings, never as copied records):
 
-- SNOMED IPS Terminology, release 2026-11 — CC BY 4.0, attribution
+- SNOMED IPS Terminology, release 2024-12 — CC BY 4.0, attribution
   SNOMED International. The unmodified release lives in the repository
-  terminology lane (`terminology/snomed-ips/2026-11/`), never in this pack.
+  terminology lane (`terminology/snomed-ips/2024-12/`), never in this pack.
 - HL7 v3 — CC0 1.0 (courtesy attribution HL7).
 - LOINC — LOINC License, attribution Regenstrief Institute. The pack carries the
   10 LOINC biomarker codes as attributed mappings; the four former `LP…` panel

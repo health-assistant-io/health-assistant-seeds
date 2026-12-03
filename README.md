@@ -10,33 +10,35 @@ The **packs** are data only. This repository also carries the validator, the
 terminology lane, CI and docs as tooling; Health Assistant never executes
 repository content.
 
-> **Status: catalog content (plan 80, P1.3).** `health-core-catalog` v1.0.0 is
+> **Status: catalog content (plan 80, P1.3).** `health-core-catalog` v1.0.1 is
 > the real 397-entry catalog generated from the current system seed tree: all 12
 > health formats, graph edges, panels, vaccine links and the OMB pass-through.
-> It carries the IPS 2026-11 attribution for SNOMED terms; the pinned IPS
-> extract is not downloaded yet, so the code→PT/FSN coverage report is recorded
-> as pending in the pack README, not fabricated.
+> It carries the IPS 2024-12 attribution for SNOMED terms; the pinned IPS
+> extract is checked in and the code→PT/FSN coverage report is recorded in
+> `terminology/snomed-ips/2024-12/COVERAGE.md`.
 >
-> The SNOMED IPS Terminology lane is pinned to **release 2026-11** (CC BY 4.0).
-> The extract is behind SNOMED International's registration form: the owner must
-> register/download it. This repository deliberately does not fabricate a zip.
+> The SNOMED IPS Terminology lane is pinned to **release 2024-12** (CC BY 4.0).
+> The unmodified extract is present in the lane; the pack audit reports zero
+> SNOMED codes outside the extract and zero wrong FSNs.
 
 ## Packs
 
 | Pack | Version | Role | Formats | Licence | Items |
 |---|---|---|---|---|---|
-| `health-core-catalog` | 1.0.0 | `catalog` | all 12 health formats (v1) | CC-BY-4.0 | 397 curated entries |
+| `health-core-catalog` | 1.0.1 | `catalog` | all 12 health formats (v1) | CC-BY-4.0 | 397 curated entries |
 
 The pack lives at `packs/neuronection/health-core-catalog/`; the root index is
 `seed-repo.json`.
 
 ## Terminology lane
 
-`terminology/snomed-ips/2026-11/` pins the SNOMED International Patient Summary
+`terminology/snomed-ips/2024-12/` pins the SNOMED International Patient Summary
 (IPS) Terminology release used at publish time to build and verify attributed
 SNOMED codes and terms. It is a **repository lane asset**, never a pack role and
-never an `items/` entry, and it never creates rows in Health Assistant. See
-[`terminology/snomed-ips/2026-11/README.md`](terminology/snomed-ips/2026-11/README.md).
+never an `items/` entry, and it never creates rows in Health Assistant. The
+generated code coverage report is
+[`COVERAGE.md`](terminology/snomed-ips/2024-12/COVERAGE.md). See
+[`terminology/snomed-ips/2024-12/README.md`](terminology/snomed-ips/2024-12/README.md).
 
 ## Add it to Health Assistant
 
@@ -98,7 +100,7 @@ Our curation is **CC-BY-4.0** (`LICENSE-DATA`); the repository's docs and
 tooling are **Apache-2.0** (`LICENSE-CODE`). The pack `license` covers our
 content only and never relicenses third-party terminology.
 
-Terminology is **IPS-first**: SNOMED IPS Terminology 2026-11 under CC BY 4.0
+Terminology is **IPS-first**: SNOMED IPS Terminology 2024-12 under CC BY 4.0
 (with attribution); open ontologies fill gaps. The default catalog ships our
 content plus LOINC, ICD-10-CM, CVX, HL7 v3 and the CDC race/ethnicity/language
 lists as attributed mappings. It ships **no ATC** content, no UMLS, no GPS
