@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "item_type": "concepts",
+    "format": "concepts",
+    "format_version": 1,
+    "dataset_vintage": "2026-12-03",
+    "license": "CC-BY-4.0",
+    "source": {
+      "url": "https://neuronection.com",
+      "retrieved_at": "2026-12-03"
+    },
+    "attribution": "Neuronection"
+  },
+  "items": [
+    {
+      "seed_key": "concept:health-core-catalog-scaffold",
+      "name": "Health Core Catalog (scaffold placeholder)",
+      "description": "Placeholder concept that keeps the repository contract valid until the health-core-catalog pack lands in P1.3. It carries no third-party code or term.",
+      "color": "#0f766e"
+    }
+  ]
+}

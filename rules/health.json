@@ -1,0 +1,318 @@
+{
+  "contract": "seed-repo-rules",
+  "schema": 1,
+  "product": "health",
+  "formats": {
+    "concepts": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "concept:"
+      },
+      "unknown_keys": "tolerate",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      },
+      "licensed_terms": {
+        "fields": [
+          "name",
+          "description"
+        ],
+        "system_field": "coding_system",
+        "code_field": "code",
+        "attribution_field": "attribution",
+        "systems": [
+          "snomed",
+          "loinc",
+          "atc",
+          "ncit",
+          "mondo",
+          "doid"
+        ],
+        "attributions": {
+          "snomed": [
+            "SNOMED International"
+          ],
+          "loinc": [
+            "Regenstrief Institute"
+          ],
+          "atc": [
+            "WHO Collaborating Centre for Drug Statistics Methodology"
+          ],
+          "ncit": [
+            "NCI EVS"
+          ],
+          "mondo": [
+            "Monarch Initiative"
+          ],
+          "doid": [
+            "Human Disease Ontology"
+          ]
+        }
+      }
+    },
+    "diseases": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "concept:"
+      },
+      "unknown_keys": "tolerate",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      },
+      "licensed_terms": {
+        "fields": [
+          "name",
+          "description"
+        ],
+        "system_field": "coding_system",
+        "code_field": "code",
+        "attribution_field": "attribution",
+        "systems": [
+          "icd10cm",
+          "icd10",
+          "mondo",
+          "doid",
+          "ncit"
+        ],
+        "attributions": {
+          "icd10cm": [
+            "CDC/NCHS"
+          ],
+          "icd10": [
+            "WHO"
+          ],
+          "mondo": [
+            "Monarch Initiative"
+          ],
+          "doid": [
+            "Human Disease Ontology"
+          ],
+          "ncit": [
+            "NCI EVS"
+          ]
+        }
+      }
+    },
+    "medications": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "medication:"
+      },
+      "unknown_keys": "tolerate",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "licensed_terms": {
+        "fields": [
+          "name"
+        ],
+        "system_field": "coding_system",
+        "code_field": "code",
+        "attribution_field": "attribution",
+        "systems": [
+          "atc"
+        ],
+        "attributions": {
+          "atc": [
+            "WHO Collaborating Centre for Drug Statistics Methodology"
+          ]
+        }
+      }
+    },
+    "vaccines": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "vaccine:"
+      },
+      "unknown_keys": "tolerate",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "licensed_terms": {
+        "fields": [
+          "name"
+        ],
+        "system_field": "coding_system",
+        "code_field": "code",
+        "attribution_field": "attribution",
+        "systems": [
+          "cvx",
+          "atc",
+          "snomed"
+        ],
+        "attributions": {
+          "cvx": [
+            "CDC"
+          ],
+          "atc": [
+            "WHO Collaborating Centre for Drug Statistics Methodology"
+          ],
+          "snomed": [
+            "SNOMED International"
+          ]
+        }
+      }
+    },
+    "allergies": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "allergy:"
+      },
+      "unknown_keys": "tolerate"
+    },
+    "clinical_event_types": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "clinical-event-type:"
+      },
+      "unknown_keys": "tolerate"
+    },
+    "anatomy_structures": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "anatomy:"
+      },
+      "unknown_keys": "tolerate",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "licensed_terms": {
+        "fields": [
+          "name",
+          "description"
+        ],
+        "system_field": "standard_system",
+        "code_field": "code",
+        "attribution_field": "attribution",
+        "systems": [
+          "snomed",
+          "uberon"
+        ],
+        "attributions": {
+          "snomed": [
+            "SNOMED International"
+          ],
+          "uberon": [
+            "Uberon"
+          ]
+        }
+      }
+    },
+    "concept_edges": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "concept-edge:"
+      },
+      "unknown_keys": "tolerate"
+    },
+    "biomarker_states": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "biomarker-state:"
+      },
+      "unknown_keys": "tolerate",
+      "required": [
+        "display"
+      ],
+      "properties": {
+        "display": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "licensed_terms": {
+        "fields": [
+          "display",
+          "description"
+        ],
+        "system_field": "system",
+        "code_field": "code",
+        "attribution_field": "attribution",
+        "systems": [
+          "snomed",
+          "hl7"
+        ],
+        "attributions": {
+          "snomed": [
+            "SNOMED International"
+          ],
+          "hl7": [
+            "HL7"
+          ]
+        }
+      }
+    },
+    "default_catalog": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": [
+          "biomarker:",
+          "unit:"
+        ]
+      },
+      "unknown_keys": "tolerate"
+    },
+    "biomarker_panels": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": "panel-membership:"
+      },
+      "unknown_keys": "tolerate"
+    },
+    "omb_race_ethnicity": {
+      "format_version": 1,
+      "seed_key": {
+        "prefix": [
+          "race:",
+          "ethnicity:",
+          "language:"
+        ]
+      },
+      "unknown_keys": "tolerate"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://neuronection.com/contracts/item-envelope.schema.json",
+  "title": "Seed pack item envelope",
+  "description": "Family contract (ADR-0078): every item file is one envelope. metadata.format + metadata.format_version identify the per-product item format; items are validated by that format's rule table (rules/<product>.json), never by this schema. Unknown metadata keys are tolerated for forward compatibility; unknown item keys follow the format's declared policy.",
+  "type": "object",
+  "required": [
+    "metadata",
+    "items"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": [
+        "format",
+        "format_version"
+      ],
+      "properties": {
+        "item_type": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{1,63}$"
+        },
+        "format": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{1,63}$"
+        },
+        "format_version": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "dataset_vintage": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "license": {
+          "type": "string",
+          "enum": [
+            "Apache-2.0",
+            "CC-BY-4.0",
+            "CC-BY-SA-4.0",
+            "CC0-1.0",
+            "MIT"
+          ]
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "url": {
+              "type": "string",
+              "pattern": "^https://"
+            },
+            "retrieved_at": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        },
+        "attribution": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "source_scope": {
+          "type": "string",
+          "enum": [
+            "tenant-template"
+          ],
+          "description": "Present only on a tenant-template export. A public pack must never carry it."
+        }
+      },
+      "additionalProperties": true
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 100000,
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+NOTICE — health-assistant-seeds
+
+Copyright 2026 Neuronection.
+
+Licence summary
+- The repository's documentation and tooling are Apache-2.0 (LICENSE-CODE).
+- Neuronection's pack data is CC-BY-4.0 (LICENSE-DATA); each pack's
+  manifest.json `license` field is authoritative for that pack's own content.
+- Third-party terminology keeps its own terms and attribution. The pack licence
+  does not relicense it.
+
+SNOMED IPS Terminology — release 2026-11
+- Product: SNOMED International Patient Summary (IPS) Terminology.
+- Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+  https://creativecommons.org/licenses/by/4.0/
+- Attribution: SNOMED International.
+- The unmodified release is a repository lane asset at
+  terminology/snomed-ips/2026-11/, not a seed pack. It is never installed and
+  never merged into a pack's item files. Terms may be reproduced with
+  attribution; codes are attributed mappings on our items.
+- No SNOMED or IPS marks or logos, and no implied endorsement. The written
+  confirmation of the licence is kept in the private ops record.
+
+LOINC
+- Licence: LOINC License, Regenstrief Institute, https://loinc.org/license/
+- Attribution: Regenstrief Institute.
+- Conditions include: do not change the field names or contents of LOINC
+  records; LOINC part (LP) codes are used only inside their LOINC terms; a LOINC
+  display name is carried with any extracted LOINC code. LOINC codes are
+  attributed mappings on our items.
+
+ICD-10-CM
+- Licence: CMS/NCHS public domain, with the CDC conditions of use,
+  https://www.cdc.gov/nchs/icd/icd-10-cm.htm
+- Attribution: CDC/NCHS. FHIR system: http://hl7.org/fhir/sid/icd-10-cm
+- Not every historical `icd10` code is a CM code; the system is labelled per
+  item. WHO ICD-10 is not distributed in this repository.
+
+CVX
+- Licence: CDC public domain, with the CDC conditions of use,
+  https://www2.cdc.gov/vaccines/ed/vactrain/cvx/
+- Attribution: CDC. Codes are attributed mappings on our vaccine items.
+
+HL7 v3
+- Licence: CC0 1.0 Universal (public-domain dedication),
+  https://creativecommons.org/publicdomain/zero/1.0/
+- Courtesy attribution: HL7.
+
+CDC race/ethnicity/language
+- Licence: CDC public domain, with the CDC conditions of use,
+  https://www.cdc.gov/
+- Attribution: CDC. The OMB categories are carried as labels; the code set is
+  attributed.
+
+Not included
+- ATC (WHOCC): the terms prohibit copying, distribution and changing the
+  material. ATC is an operator-supplied supplement, never public catalog data.
+- UMLS: never used or redistributed.
+- WHO ICD-10: an operator supplement; the public catalog uses ICD-10-CM.
+- SNOMED GPS: a CC BY-ND 4.0 fallback only; not used while the IPS lane is
+  pinned.
+- Anatomy figures: the CC BY-SA 3.0 third-party figure set stays an app asset,
+  not pack data; its notice stays with the files.
+
+No relicensing. Neuronection's CC-BY-4.0 covers our curation only; the
+third-party terms above continue to govern their systems. See each pack's
+NOTICE and THIRD-PARTY-NOTICES, and docs/licensing.md.

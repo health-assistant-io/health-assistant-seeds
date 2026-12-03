@@ -1,0 +1,17 @@
+{
+  "contract": "seed-validator-checksum",
+  "files": {
+    "rules/health.json": "6444bc9f5b92823bb3a6884425c9d01194f0ac27e55c6cd906c5f91b555b09ca",
+    "schema/item-envelope.schema.json": "2252b76715e3630c1a1c93e7da956b25a980060d4a28a1b1e42a64afe23afa00",
+    "schema/rules.schema.json": "ea8752d2197db154016c2d7a7539d4c7c84886086c5d3a0accbfdfb7a1e1b3cc",
+    "schema/seed-repo.schema.json": "3bcf7d4a635049980542439d4e4a6ecd9932aad62bb01c228c0a9fc99e7b05e2",
+    "scripts/lib/canonical.mjs": "d7fb71fcd794de9589b5ba94344cfc4f50221d6e2a6531d423e06e5021e165bd",
+    "scripts/lib/errors.mjs": "02664f836147cc46b9ada346813bb04d7d3fb9f5799fc3c0b0b6b59de8d39fb3",
+    "scripts/lib/index.mjs": "12f5171a6c35131f7a9cccae112dce73987ac3599177e54defb0df0472882735",
+    "scripts/lib/manifest.mjs": "e5be1fdbd363b8df7bc3813d210f71852bcedbcc5703e41f4279b659d2eb233e",
+    "scripts/lib/repo.mjs": "eed4c98afa9efbaf2ceb6a05453c3282d1ac5d637447c6f3a77b29b208ea1458",
+    "scripts/lib/rules.mjs": "4520a0c0c0f48db15d4ae55124d138abd604d3ff3931028cc03c95272679d27f",
+    "scripts/validate.mjs": "2f9e701cf4822174e6f15ed4ed86b3fc3a6af0e3cc90c4bfa0a36e5a218cbb78"
+  },
+  "schema": 1
+}

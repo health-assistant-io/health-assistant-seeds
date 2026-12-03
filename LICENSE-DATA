@@ -1,0 +1,13 @@
+Copyright 2026 Neuronection.
+
+Pack data in this repository is licensed under the Creative Commons Attribution
+4.0 International license (CC-BY-4.0):
+
+https://creativecommons.org/licenses/by/4.0/
+
+Each pack's `manifest.json` `license` field is authoritative. Attribution:
+Neuronection, https://neuronection.com.
+
+This licence covers Neuronection's own curation only. It does not relicense any
+third-party terminology; each system keeps its own licence and attribution (see
+`THIRD-PARTY-NOTICES` and the repository `NOTICE`).

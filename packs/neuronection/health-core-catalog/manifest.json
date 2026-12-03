@@ -1,0 +1,39 @@
+{
+  "id": "health-core-catalog",
+  "schema_version": "1.0",
+  "version": "0.1.0",
+  "role": "catalog",
+  "license": "CC-BY-4.0",
+  "scope": "system",
+  "priority": 0,
+  "min_app_version": "0.12.2",
+  "description": "Scaffold placeholder for Health Assistant's default catalog; the 412-item catalog lands in P1.3.",
+  "item_files": [
+    {
+      "path": "items/concepts/concepts.json",
+      "sha256": "02d61e8be354cd030a92c06a5ad83e36f014eaaee04f965eb6051be6638fa14f"
+    }
+  ],
+  "notices": [
+    {
+      "path": "NOTICE",
+      "sha256": "968b4e9b00aed8362e4698319c9175501bb67e29e35f200f5c81f9bd7b61fdcd"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES",
+      "sha256": "60154cd7553d1fe0b42754a0dd705a8b5be9ca76eb9571b11c4ace86415c74c1"
+    }
+  ],
+  "third_party": [
+    {
+      "system": "snomed",
+      "license": "CC-BY-4.0",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "hl7",
+      "license": "CC0-1.0",
+      "notice": "THIRD-PARTY-NOTICES"
+    }
+  ]
+}

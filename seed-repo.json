@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "kind": "seed-repo",
+  "publisher": {
+    "id": "neuronection",
+    "name": "Neuronection",
+    "homepage": "https://neuronection.com",
+    "contact": "seeds@neuronection.com"
+  },
+  "packs": [
+    {
+      "id": "health-core-catalog",
+      "path": "packs/neuronection/health-core-catalog",
+      "manifest": "packs/neuronection/health-core-catalog/manifest.json",
+      "itemTypes": [
+        "concepts"
+      ],
+      "license": "CC-BY-4.0",
+      "role": "catalog",
+      "version": "0.1.0",
+      "digest": "sha256:3cd71e03b9304853397dea65d608d2204516bae804f9903a577384b606fe1725",
+      "signature": null
+    }
+  ]
+}

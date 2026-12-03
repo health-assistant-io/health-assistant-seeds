@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://neuronection.com/contracts/seed-repo.schema.json",
+  "title": "Seed repository index",
+  "description": "Family contract (ADR-0078) for the root seed-repo.json of a seed repository: discovery, publisher identity and per-pack digests. Packs are data only; the index is never executed.",
+  "type": "object",
+  "required": ["schemaVersion", "kind", "publisher", "packs"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1,
+      "description": "Repository layout version. A newer major is refused by the consumer."
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["seed-repo", "career-seed-repo"],
+      "description": "Repository kind. 'career-seed-repo' is the pre-ADR-0078 spelling and stays accepted for existing repositories."
+    },
+    "publisher": {
+      "type": "object",
+      "required": ["id", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,63}$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "homepage": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "contact": { "type": "string", "maxLength": 200 }
+      }
+    },
+    "packs": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "required": ["id", "path", "manifest", "itemTypes", "license", "version", "digest"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]{2,63}$" },
+          "path": { "type": "string", "pattern": "^packs/[a-z][a-z0-9-]{1,63}/[a-z][a-z0-9-]{1,63}$" },
+          "manifest": { "type": "string", "pattern": "^packs/[a-z][a-z0-9-]{1,63}/[a-z][a-z0-9-]{1,63}/manifest\\.json$" },
+          "itemTypes": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" }
+          },
+          "license": {
+            "type": "string",
+            "enum": ["Apache-2.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC0-1.0", "MIT"]
+          },
+          "role": { "type": "string", "enum": ["catalog", "supplement", "overlay"] },
+          "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.-]+)?$" },
+          "digest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+          "signature": { "type": ["string", "null"], "maxLength": 200 }
+        }
+      }
+    }
+  }
+}

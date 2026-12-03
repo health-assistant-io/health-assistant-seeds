@@ -1,0 +1,330 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://neuronection.com/contracts/seed-repo-rules.schema.json",
+  "title": "Per-product seed item rule table",
+  "description": "Family contract (ADR-0078) for rules/<product>.json: the declared, data-only description of a product's item formats. The core (index/manifest/digest/derive) is never delegated to a rule table; a bounded rules/<product>.mjs may add per-item checks JSON cannot express.",
+  "type": "object",
+  "required": [
+    "contract",
+    "schema",
+    "product",
+    "formats"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "contract": {
+      "type": "string",
+      "const": "seed-repo-rules"
+    },
+    "schema": {
+      "type": "integer",
+      "const": 1
+    },
+    "product": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "formats": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "format_version",
+          "seed_key"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "format_version": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 99
+          },
+          "seed_key": {
+            "type": "object",
+            "required": [
+              "prefix"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "prefix": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9-]*:$"
+                  },
+                  {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]*:$"
+                    }
+                  }
+                ]
+              },
+              "pattern": {
+                "type": "string"
+              }
+            }
+          },
+          "required": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "properties": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "enum": [
+                    "string",
+                    "integer",
+                    "number",
+                    "boolean",
+                    "object",
+                    "array",
+                    "string[]"
+                  ]
+                },
+                "enum": {
+                  "type": "array"
+                },
+                "minimum": {
+                  "type": "number"
+                },
+                "maximum": {
+                  "type": "number"
+                },
+                "minLength": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "maxLength": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pattern": {
+                  "type": "string"
+                },
+                "maxItems": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          },
+          "required_if": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "field",
+                "equals",
+                "require"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "field": {
+                  "type": "string"
+                },
+                "equals": {},
+                "require": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "forbid": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "object_arrays": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "properties"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "required": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "max_items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "properties": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "type": {
+                        "enum": [
+                          "string",
+                          "integer",
+                          "number",
+                          "boolean"
+                        ]
+                      },
+                      "enum": {
+                        "type": "array"
+                      },
+                      "minimum": {
+                        "type": "number"
+                      },
+                      "maximum": {
+                        "type": "number"
+                      },
+                      "pattern": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "derived_key": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "template"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "template": {
+                  "type": "string",
+                  "description": "A seed_key template such as 'metric-dimension:${key}'. The core expands ${field} from the item and requires an exact match."
+                }
+              }
+            }
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "field",
+                "target_prefix"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "field": {
+                  "type": "string"
+                },
+                "target_prefix": {
+                  "type": "string"
+                },
+                "must_resolve": {
+                  "type": "boolean"
+                },
+                "resolve": {
+                  "enum": [
+                    "key",
+                    "body"
+                  ],
+                  "description": "'key' (default): the field carries a full seed_key. 'body': the field carries a bare key body and the target_prefix is applied before resolution."
+                }
+              }
+            }
+          },
+          "caps": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "max_items": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          },
+          "unknown_keys": {
+            "enum": [
+              "reject",
+              "tolerate"
+            ]
+          },
+          "licensed_terms": {
+            "type": "object",
+            "required": [
+              "fields",
+              "system_field",
+              "attribution_field"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "fields": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "system_field": {
+                "type": "string"
+              },
+              "code_field": {
+                "type": "string"
+              },
+              "attribution_field": {
+                "type": "string"
+              },
+              "allowed_attribution": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "systems": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "mapping_field": {
+                "type": "string",
+                "description": "Field that carries licensed mappings ([{system, code, attribution?}]). The item's own identity (system_field) must never be a licensed terminology."
+              },
+              "attributions": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "description": "Per-system required attribution strings, e.g. {snomed:[\"SNOMED International\"], loinc:[\"Regenstrief Institute\"]}."
+              }
+            }
+          },
+          "envelope_required": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "item_type",
+                "dataset_vintage"
+              ]
+            },
+            "uniqueItems": true
+          }
+        }
+      }
+    }
+  }
+}

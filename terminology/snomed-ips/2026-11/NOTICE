@@ -1,0 +1,22 @@
+SNOMED IPS Terminology — release 2026-11
+
+The SNOMED International Patient Summary (IPS) Terminology release pinned in
+this directory is published by SNOMED International under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+
+  https://creativecommons.org/licenses/by/4.0/
+
+Attribution: SNOMED International.
+
+The release is redistributed unmodified and in whole. It is a repository
+terminology lane asset used at publish time; it is not a seed pack, is never
+installed, and is never merged into a pack's item files. Neuronection's own
+catalog content is licensed separately (CC-BY-4.0, see LICENSE-DATA); the IPS
+content is not relicensed under it.
+
+No SNOMED International or IPS marks or logos are used, and nothing here implies
+endorsement by SNOMED International.
+
+The exact release package name and its sha256 are recorded when the owner
+registers/downloads the release from SNOMED International. This scaffold does
+not include a fabricated extract.

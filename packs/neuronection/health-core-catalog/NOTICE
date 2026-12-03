@@ -1,0 +1,33 @@
+health-core-catalog — NOTICE
+
+Copyright 2026 Neuronection.
+
+Neuronection's own catalog content in this pack (names, descriptions, keys and
+relationships) is licensed under the Creative Commons Attribution 4.0
+International licence (CC-BY-4.0):
+
+  https://creativecommons.org/licenses/by/4.0/
+
+Attribution: Neuronection, https://neuronection.com.
+
+The pack's `manifest.json` `license` field is authoritative for our content. It
+does not relicense any third-party terminology; each system keeps its own terms
+and attribution. The per-system notices travel in THIRD-PARTY-NOTICES.
+
+Third-party terminology referenced by the catalog (carried as attributed
+mappings, never as copied records):
+
+- SNOMED IPS Terminology, release 2026-11 — CC BY 4.0, attribution
+  SNOMED International. The unmodified release lives in the repository
+  terminology lane (`terminology/snomed-ips/2026-11/`), never in this pack.
+- HL7 v3 — CC0 1.0 (courtesy attribution HL7).
+- LOINC — LOINC License, attribution Regenstrief Institute.
+- ICD-10-CM — CMS/NCHS public domain with the CDC conditions, attribution
+  CDC/NCHS.
+- CVX — CDC public domain with the CDC conditions, attribution CDC.
+- CDC race/ethnicity/language — CDC public domain with the CDC conditions.
+
+ATC (WHOCC), UMLS and WHO ICD-10 are not part of this pack. There is no SNOMED
+or IPS logo, mark or implied endorsement.
+
+See THIRD-PARTY-NOTICES for the full text of each system's terms.

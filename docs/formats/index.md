@@ -1,0 +1,60 @@
+# Health format rules
+
+The current authority is the synced rule table
+[`../../rules/health.json`](../../rules/health.json). This page is an index, not
+a replacement for it. Full per-format docs land with the catalog content
+(P1.3/P1.4); a third-party author should read the rule table until then.
+
+Every format is one item file `items/<format>/<name>.json` whose envelope
+declares `format` + `format_version` (v1). `unknown_keys` is `tolerate` for
+health. A licensed code is an attribute on our item (`coding_system` + `code` +
+`attribution` or a mapping), never a copied terminology record.
+
+| Format | `seed_key` prefix | What it holds | Licensed terms |
+|---|---|---|---|
+| `concepts` | `concept:` | clinical concepts, specialties, body systems | SNOMED (IPS), LOINC, ATC, NCIt, MONDO, DOID |
+| `diseases` | `concept:` | diagnoses | ICD-10-CM, ICD-10, MONDO, DOID, NCIt |
+| `medications` | `medication:` | drugs and classes | ATC |
+| `vaccines` | `vaccine:` | vaccine products | CVX, ATC, SNOMED |
+| `allergies` | `allergy:` | allergens | — |
+| `clinical_event_types` | `clinical-event-type:` | clinical event taxonomy | — |
+| `anatomy_structures` | `anatomy:` | anatomy | SNOMED (IPS), Uberon |
+| `concept_edges` | `concept-edge:` | relationships between our concepts | — |
+| `biomarker_states` | `biomarker-state:` | state vocabulary | SNOMED (IPS), HL7 |
+| `default_catalog` | `biomarker:`, `unit:` | default biomarkers and units | — |
+| `biomarker_panels` | `panel-membership:` | panel membership edges | — |
+| `omb_race_ethnicity` | `race:`, `ethnicity:`, `language:` | OMB pass-through labels | CDC |
+
+Licensed-term attribution is enforced per system by the rule table
+(`licensed_terms.attributions`). Under the pinned IPS lane the SNOMED attribution
+is `SNOMED International`; a licensed term or mapping without it is
+`LICENSED_TERM_UNATTRIBUTED`. The full licence inventory is in
+[`../licensing.md`](../licensing.md).
+
+## Envelope
+
+```json
+{
+  "metadata": {
+    "item_type": "concepts",
+    "format": "concepts",
+    "format_version": 1,
+    "dataset_vintage": "2026-12-03",
+    "license": "CC-BY-4.0",
+    "source": { "url": "https://example.org/source", "retrieved_at": "2026-12-03" },
+    "attribution": "Neuronection"
+  },
+  "items": []
+}
+```
+
+`metadata.item_type` must equal `format`; `metadata.license` must equal the pack
+licence; `dataset_vintage` is `YYYY-MM-DD`. A public pack must not carry
+`metadata.source_scope: tenant-template`.
+
+## Adding a format
+
+A new format is additive: add `items/<format>/` with `format_version: 1`, a rule
+entry in `rules/health.json` (in the canonical `dev/contracts/seed-repo/`, then
+sync), a format doc here, and the item content. The repository layout does not
+change.
