@@ -1,7 +1,7 @@
 {
   "contract": "seed-validator-checksum",
   "files": {
-    "rules/health.json": "6444bc9f5b92823bb3a6884425c9d01194f0ac27e55c6cd906c5f91b555b09ca",
+    "rules/health.json": "9d0913cd1562250d23dd2d36998f135e8fe3dd130aa3d84895958bbeaba024bc",
     "schema/item-envelope.schema.json": "2252b76715e3630c1a1c93e7da956b25a980060d4a28a1b1e42a64afe23afa00",
     "schema/rules.schema.json": "ea8752d2197db154016c2d7a7539d4c7c84886086c5d3a0accbfdfb7a1e1b3cc",
     "schema/seed-repo.schema.json": "3bcf7d4a635049980542439d4e4a6ecd9932aad62bb01c228c0a9fc99e7b05e2",

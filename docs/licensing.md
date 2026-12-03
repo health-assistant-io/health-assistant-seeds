@@ -93,9 +93,9 @@ attribute.
 
 CMS/NCHS public domain with four CDC conditions (attribution, no-endorsement
 disclaimer, no substantive change, "available free"). The FHIR URI is
-`http://hl7.org/fhir/sid/icd-10-cm`. Not all historical `icd10` codes are CM —
-`U07.1` is WHO — so the label is per item, never a blanket rename. WHO ICD-10 is
-not distributed here.
+`http://hl7.org/fhir/sid/icd-10-cm`. The catalog's 57 diagnosis entries are
+labelled `icd10cm` with the CM URI; U07.1 (COVID-19) is present in the CM
+edition. WHO ICD-10 is an operator supplement and is not distributed here.
 
 ### CVX, HL7 v3, CDC lists
 

@@ -1,27 +1,71 @@
 {
   "id": "health-core-catalog",
   "schema_version": "1.0",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "role": "catalog",
   "license": "CC-BY-4.0",
   "scope": "system",
   "priority": 0,
   "min_app_version": "0.12.2",
-  "description": "Scaffold placeholder for Health Assistant's default catalog; the 412-item catalog lands in P1.3.",
+  "description": "Curated Health Assistant catalog: 12 formats covering concepts, diseases, medications, vaccines, allergies, clinical event types, anatomy, biomarker states/definitions/panels, graph edges and the OMB picklist. Third-party codes are attributed mappings; no ATC, UMLS or WHO ICD-10.",
   "item_files": [
     {
       "path": "items/concepts/concepts.json",
-      "sha256": "02d61e8be354cd030a92c06a5ad83e36f014eaaee04f965eb6051be6638fa14f"
+      "sha256": "e577387f459e84ca9690b1063b765628519eec9f26488f2137d1310b0fca5358"
+    },
+    {
+      "path": "items/diseases/diseases.json",
+      "sha256": "d7621b9a6c3f190c7eabe284336e7a9ef4b4c78ba1ebb442704bb3caee2c54d0"
+    },
+    {
+      "path": "items/medications/medications.json",
+      "sha256": "06dece39e8b17c60190119fbe384f323f10023b632a36f7b21b1150c7d15eccf"
+    },
+    {
+      "path": "items/vaccines/vaccines.json",
+      "sha256": "d43dd5898b3492c4ed81ddd5ca747e8fe64abb19b34c98e808776de0954836b9"
+    },
+    {
+      "path": "items/clinical_event_types/clinical_event_types.json",
+      "sha256": "5ca2929f2b2ad22092860b2615b42a7d5ed7d91fd72204a8c6d89290a6dc11ec"
+    },
+    {
+      "path": "items/allergies/allergies.json",
+      "sha256": "d4b4c0772958e2eb7787fc338bafe39249d675d1c56202ac968b8315e7c5561a"
+    },
+    {
+      "path": "items/anatomy_structures/anatomy_structures.json",
+      "sha256": "b25536c81d25c81afccb6e46ca86f46fbd852981c49ab4b4090e390730b00796"
+    },
+    {
+      "path": "items/biomarker_states/biomarker_states.json",
+      "sha256": "ed636c770519961144bb52b2cc485b3fa50f4ac4481b9f11e3dbcb15456c6257"
+    },
+    {
+      "path": "items/default_catalog/default_catalog.json",
+      "sha256": "ea520e19a5ff37173496f73c8dd29d2971985f790a3c7f3f1c6fb00df6d61ff2"
+    },
+    {
+      "path": "items/concept_edges/concept_edges.json",
+      "sha256": "761ab7ffc3ef1e6e7f153858632a8360a82c08ec0b15ace6b41416eaa5a6b69f"
+    },
+    {
+      "path": "items/biomarker_panels/biomarker_panels.json",
+      "sha256": "004ebec0719ff4f4480226728dc28ee85d2384b9d296772e3d56748e1c2ce4c2"
+    },
+    {
+      "path": "items/omb_race_ethnicity/omb_race_ethnicity.json",
+      "sha256": "639a9508bc27a42ac2dbbe1664b4ddf93e92b7e21dbca31a0b0acd1c766a11ac"
     }
   ],
   "notices": [
     {
       "path": "NOTICE",
-      "sha256": "968b4e9b00aed8362e4698319c9175501bb67e29e35f200f5c81f9bd7b61fdcd"
+      "sha256": "c1e55b659fb0afa8818456b54506d9af8ba4e903ac5a72bc70649b3f4bc20c39"
     },
     {
       "path": "THIRD-PARTY-NOTICES",
-      "sha256": "60154cd7553d1fe0b42754a0dd705a8b5be9ca76eb9571b11c4ace86415c74c1"
+      "sha256": "2e837528c8993e475170b31f00a256f79712951ac03d73faa91ec6e5f713fe33"
     }
   ],
   "third_party": [

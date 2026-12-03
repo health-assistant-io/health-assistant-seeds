@@ -37,7 +37,8 @@
           "atc",
           "ncit",
           "mondo",
-          "doid"
+          "doid",
+          "maxo"
         ],
         "attributions": {
           "snomed": [
@@ -57,6 +58,9 @@
           ],
           "doid": [
             "Human Disease Ontology"
+          ],
+          "maxo": [
+            "MAxO"
           ]
         }
       }
@@ -194,14 +198,92 @@
       "seed_key": {
         "prefix": "allergy:"
       },
-      "unknown_keys": "tolerate"
+      "unknown_keys": "tolerate",
+      "required": [
+        "name",
+        "category"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "FOOD",
+            "MEDICATION",
+            "ENVIRONMENT",
+            "BIOLOGIC",
+            "OTHER"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "typical_reactions": {
+          "type": "string[]",
+          "maxItems": 20
+        }
+      }
     },
     "clinical_event_types": {
       "format_version": 1,
       "seed_key": {
         "prefix": "clinical-event-type:"
       },
-      "unknown_keys": "tolerate"
+      "unknown_keys": "tolerate",
+      "required": [
+        "slug",
+        "name",
+        "category_slug",
+        "schedule_kind"
+      ],
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "category_slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "icon": {
+          "type": "object"
+        },
+        "schedule_kind": {
+          "type": "string",
+          "enum": [
+            "state",
+            "range",
+            "recurring",
+            "point"
+          ]
+        },
+        "metadata_schema": {
+          "type": "object"
+        }
+      },
+      "derived_key": [
+        {
+          "template": "clinical-event-type:${slug}"
+        }
+      ]
     },
     "anatomy_structures": {
       "format_version": 1,
@@ -246,7 +328,76 @@
       "seed_key": {
         "prefix": "concept-edge:"
       },
-      "unknown_keys": "tolerate"
+      "unknown_keys": "tolerate",
+      "required": [
+        "src_slug",
+        "dst_slug",
+        "relation"
+      ],
+      "properties": {
+        "src_slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "src_type": {
+          "type": "string",
+          "enum": [
+            "concept",
+            "anatomy",
+            "biomarker",
+            "medication",
+            "vaccine",
+            "immunization"
+          ]
+        },
+        "dst_slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "dst_type": {
+          "type": "string",
+          "enum": [
+            "concept",
+            "anatomy",
+            "biomarker",
+            "medication",
+            "vaccine",
+            "immunization"
+          ]
+        },
+        "relation": {
+          "type": "string",
+          "enum": [
+            "MEMBER_OF",
+            "HAS_SPECIALTY",
+            "CLASSIFIED_AS",
+            "EXAMINES",
+            "IMAGES",
+            "PERFORMS",
+            "ORDERS",
+            "LOCATED_IN",
+            "PART_OF",
+            "AFFECTS",
+            "TREATS",
+            "INDICATES",
+            "PREVENTS",
+            "CONTRAINDICATES",
+            "CORRELATES_WITH",
+            "CAUSED_BY",
+            "MONITORS",
+            "RISK_OF",
+            "SCREENS_FOR",
+            "BRANCH_OF",
+            "DRAINS_INTO",
+            "ARTICULATES_WITH",
+            "INNERVATED_BY",
+            "SUPPLIED_BY",
+            "CONTINUOUS_WITH"
+          ]
+        }
+      }
     },
     "biomarker_states": {
       "format_version": 1,
@@ -294,14 +445,147 @@
           "unit:"
         ]
       },
-      "unknown_keys": "tolerate"
+      "unknown_keys": "tolerate",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "unit",
+            "biomarker"
+          ]
+        },
+        "symbol": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "quantity_type": {
+          "type": "string",
+          "enum": [
+            "MASS_CONCENTRATION",
+            "MOLAR_CONCENTRATION",
+            "NUMBER_CONCENTRATION",
+            "PERCENTAGE",
+            "PRESSURE",
+            "VOLUME",
+            "MASS",
+            "TIME",
+            "RATIO",
+            "TEMPERATURE",
+            "OTHER"
+          ]
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "coding_system": {
+          "type": "string",
+          "enum": [
+            "loinc",
+            "custom"
+          ]
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "class_concept_slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "preferred_unit_symbol": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50
+        },
+        "aliases": {
+          "type": "string[]",
+          "maxItems": 20
+        },
+        "info": {
+          "type": "string",
+          "maxLength": 2000
+        }
+      },
+      "required_if": [
+        {
+          "field": "kind",
+          "equals": "unit",
+          "require": [
+            "symbol",
+            "name"
+          ]
+        },
+        {
+          "field": "kind",
+          "equals": "biomarker",
+          "require": [
+            "slug",
+            "name"
+          ]
+        }
+      ],
+      "licensed_terms": {
+        "fields": [
+          "name",
+          "info"
+        ],
+        "system_field": "coding_system",
+        "code_field": "code",
+        "attribution_field": "attribution",
+        "systems": [
+          "loinc"
+        ],
+        "attributions": {
+          "loinc": [
+            "Regenstrief Institute"
+          ]
+        }
+      }
     },
     "biomarker_panels": {
       "format_version": 1,
       "seed_key": {
         "prefix": "panel-membership:"
       },
-      "unknown_keys": "tolerate"
+      "unknown_keys": "tolerate",
+      "required": [
+        "panel_slug",
+        "biomarker_slug"
+      ],
+      "properties": {
+        "panel_slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "biomarker_slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "derived_key": [
+        {
+          "template": "panel-membership:${panel_slug}/${biomarker_slug}"
+        }
+      ]
     },
     "omb_race_ethnicity": {
       "format_version": 1,
@@ -312,7 +596,39 @@
           "language:"
         ]
       },
-      "unknown_keys": "tolerate"
+      "unknown_keys": "tolerate",
+      "required": [
+        "code",
+        "display"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50
+        },
+        "display": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "licensed_terms": {
+        "fields": [
+          "display"
+        ],
+        "system_field": "coding_system",
+        "code_field": "code",
+        "attribution_field": "attribution",
+        "systems": [
+          "cdc"
+        ],
+        "attributions": {
+          "cdc": [
+            "CDC"
+          ]
+        }
+      }
     }
   }
 }

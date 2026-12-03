@@ -39,8 +39,14 @@ When the owner adds it:
 4. Re-run the repository validator and commit the archive in the same change as
    the recorded sha256.
 
-Until then, the catalog pack may use only **our own** concept content; no
-SNOMED-derived term and no code that depends on extract membership is published.
+Until the extract is added, the catalog's code→PT/FSN coverage report is
+**pending** and is not fabricated: the pack carries the existing codes as
+attributed mappings and records the pending check in its README. The SNOMED
+attribution in `rules/health.json` (`SNOMED International`) is present on every
+catalog item that carries a SNOMED code or term. The duplicate `394812008` is
+resolved separately: a live SNOMED CT lookup resolves it to “Dental medicine
+specialties” (inactive), so the catalog removes it from both specialties instead
+of reassigning it.
 
 ## Use rules
 

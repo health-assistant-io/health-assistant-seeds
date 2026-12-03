@@ -2,8 +2,9 @@
 
 The current authority is the synced rule table
 [`../../rules/health.json`](../../rules/health.json). This page is an index, not
-a replacement for it. Full per-format docs land with the catalog content
-(P1.3/P1.4); a third-party author should read the rule table until then.
+a replacement for it. The catalog content is populated (P1.3); full per-format
+guides are completed in P1.4, so a third-party author should read the rule table
+until then.
 
 Every format is one item file `items/<format>/<name>.json` whose envelope
 declares `format` + `format_version` (v1). `unknown_keys` is `tolerate` for
@@ -12,18 +13,28 @@ health. A licensed code is an attribute on our item (`coding_system` + `code` +
 
 | Format | `seed_key` prefix | What it holds | Licensed terms |
 |---|---|---|---|
-| `concepts` | `concept:` | clinical concepts, specialties, body systems | SNOMED (IPS), LOINC, ATC, NCIt, MONDO, DOID |
-| `diseases` | `concept:` | diagnoses | ICD-10-CM, ICD-10, MONDO, DOID, NCIt |
-| `medications` | `medication:` | drugs and classes | ATC |
+| `concepts` | `concept:` | clinical concepts, specialties, body systems | SNOMED (IPS), LOINC, ATC, NCIt, MONDO, DOID, MAxO |
+| `diseases` | `concept:` | diagnoses | ICD-10-CM, MONDO, DOID, NCIt |
+| `medications` | `medication:` | drugs and classes | ATC (operator supplement only; none in the public catalog) |
 | `vaccines` | `vaccine:` | vaccine products | CVX, ATC, SNOMED |
 | `allergies` | `allergy:` | allergens | — |
 | `clinical_event_types` | `clinical-event-type:` | clinical event taxonomy | — |
 | `anatomy_structures` | `anatomy:` | anatomy | SNOMED (IPS), Uberon |
 | `concept_edges` | `concept-edge:` | relationships between our concepts | — |
 | `biomarker_states` | `biomarker-state:` | state vocabulary | SNOMED (IPS), HL7 |
-| `default_catalog` | `biomarker:`, `unit:` | default biomarkers and units | — |
+| `default_catalog` | `biomarker:`, `unit:` | default biomarkers and units | LOINC |
 | `biomarker_panels` | `panel-membership:` | panel membership edges | — |
-| `omb_race_ethnicity` | `race:`, `ethnicity:`, `language:` | OMB pass-through labels | CDC |
+| `omb_race_ethnicity` | `race:`, `ethnicity:`, `language:` | OMB pass-through labels | CDC (race/ethnicity) |
+
+### The two non-`items[]` formats
+
+`default_catalog` and `omb_race_ethnicity` keep the app's historical named
+collections (`units[]`/`biomarkers[]` and `races[]`/`ethnicities[]`/`languages[]`)
+so the current app parser can consume them. Each file also carries a canonical
+`items[]` projection of the same entries for the repository rule engine: a unit
+or biomarker item is tagged `kind: "unit" | "biomarker"`; an OMB item is the
+`race:`/`ethnicity:`/`language:` row. The projection is generated from the named
+collections and must stay in sync with them.
 
 Licensed-term attribution is enforced per system by the rule table
 (`licensed_terms.attributions`). Under the pinned IPS lane the SNOMED attribution

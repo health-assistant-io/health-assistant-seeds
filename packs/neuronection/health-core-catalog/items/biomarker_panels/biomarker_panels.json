@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "item_type": "biomarker_panels",
+    "format": "biomarker_panels",
+    "format_version": 1,
+    "dataset_vintage": "2026-07-07",
+    "license": "CC-BY-4.0",
+    "source": {
+      "url": "https://neuronection.com",
+      "retrieved_at": "2026-12-03"
+    },
+    "attribution": "Neuronection"
+  },
+  "items": [
+    {
+      "seed_key": "panel-membership:lipid-panel/cholesterol-total",
+      "panel_slug": "lipid-panel",
+      "biomarker_slug": "cholesterol-total"
+    },
+    {
+      "seed_key": "panel-membership:lipid-panel/cholesterol-hdl",
+      "panel_slug": "lipid-panel",
+      "biomarker_slug": "cholesterol-hdl"
+    },
+    {
+      "seed_key": "panel-membership:lipid-panel/cholesterol-ldl",
+      "panel_slug": "lipid-panel",
+      "biomarker_slug": "cholesterol-ldl"
+    },
+    {
+      "seed_key": "panel-membership:lipid-panel/triglycerides",
+      "panel_slug": "lipid-panel",
+      "biomarker_slug": "triglycerides"
+    },
+    {
+      "seed_key": "panel-membership:cbc-panel/hemoglobin",
+      "panel_slug": "cbc-panel",
+      "biomarker_slug": "hemoglobin"
+    },
+    {
+      "seed_key": "panel-membership:cbc-panel/wbc",
+      "panel_slug": "cbc-panel",
+      "biomarker_slug": "wbc"
+    },
+    {
+      "seed_key": "panel-membership:cbc-panel/platelets",
+      "panel_slug": "cbc-panel",
+      "biomarker_slug": "platelets"
+    }
+  ]
+}

@@ -10,20 +10,22 @@ The **packs** are data only. This repository also carries the validator, the
 terminology lane, CI and docs as tooling; Health Assistant never executes
 repository content.
 
-> **Status: scaffold (plan 80, P1.5).** The repository validates end to end, but
-> `health-core-catalog` is a **valid placeholder**: one own-authored concept.
-> The real 412-item catalog, its graph edges, panels and vaccine links land in
-> P1.3. Do not publish the placeholder as the health catalog.
+> **Status: catalog content (plan 80, P1.3).** `health-core-catalog` v1.0.0 is
+> the real 397-entry catalog generated from the current system seed tree: all 12
+> health formats, graph edges, panels, vaccine links and the OMB pass-through.
+> It carries the IPS 2026-11 attribution for SNOMED terms; the pinned IPS
+> extract is not downloaded yet, so the code→PT/FSN coverage report is recorded
+> as pending in the pack README, not fabricated.
 >
 > The SNOMED IPS Terminology lane is pinned to **release 2026-11** (CC BY 4.0).
 > The extract is behind SNOMED International's registration form: the owner must
-> register/download it. This scaffold deliberately does not fabricate a zip.
+> register/download it. This repository deliberately does not fabricate a zip.
 
 ## Packs
 
 | Pack | Version | Role | Formats | Licence | Items |
 |---|---|---|---|---|---|
-| `health-core-catalog` | 0.1.0 (placeholder) | `catalog` | `concepts` v1 | CC-BY-4.0 | 1 own-authored concept |
+| `health-core-catalog` | 1.0.0 | `catalog` | all 12 health formats (v1) | CC-BY-4.0 | 397 curated entries |
 
 The pack lives at `packs/neuronection/health-core-catalog/`; the root index is
 `seed-repo.json`.
@@ -71,15 +73,24 @@ The layout is versioned on three axes — repo `schemaVersion`, pack
 
 | Format | Status |
 |---|---|
-| `concepts` | v1 — placeholder item |
-| `diseases`, `medications`, `vaccines`, `allergies` | v1 rules — content in P1.3 |
-| `clinical_event_types`, `anatomy_structures`, `concept_edges` | v1 rules — content in P1.3 |
-| `biomarker_states`, `biomarker_panels`, `default_catalog` | v1 rules — content in P1.3 |
-| `omb_race_ethnicity` | v1 rules — OMB pass-through, content in P1.3 |
+| `concepts` | v1 — 46 entries |
+| `diseases` | v1 — 57 ICD-10-CM entries |
+| `medications` | v1 — 7 entries (no ATC) |
+| `vaccines` | v1 — 7 CVX-coded entries |
+| `allergies` | v1 — 18 entries |
+| `clinical_event_types` | v1 — 9 entries |
+| `anatomy_structures` | v1 — 54 entries |
+| `concept_edges` | v1 — 129 edges between our concepts |
+| `biomarker_states` | v1 — 22 states |
+| `biomarker_panels` | v1 — 7 panel memberships |
+| `default_catalog` | v1 — 7 units + 10 biomarkers |
+| `omb_race_ethnicity` | v1 — OMB pass-through (5 races, 2 ethnicities, 17 languages) |
 
-Format docs land with the catalog (P1.3/P1.4). The rule table in
+Per-format docs are being completed in P1.4; the rule table in
 `rules/health.json` is the current authority for keys and seed-key prefixes; see
-[`docs/formats/index.md`](docs/formats/index.md).
+[`docs/formats/index.md`](docs/formats/index.md). The two non-`items[]` formats
+(`default_catalog`, `omb_race_ethnicity`) carry the app's named collections plus
+a canonical `items[]` projection for the repository rule engine.
 
 ## Licensing
 
