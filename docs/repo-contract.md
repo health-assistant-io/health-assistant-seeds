@@ -42,6 +42,9 @@ repo change:
 ├── LICENSE                 # repository docs/tooling (Apache-2.0)
 ├── LICENSE-CODE            # Apache-2.0
 ├── LICENSE-DATA            # default pack licence (CC-BY-4.0)
+├── LICENSES/
+│   ├── Apache-2.0.txt      # full Apache-2.0 text
+│   └── CC-BY-4.0.txt       # full CC BY 4.0 text
 ├── NOTICE                  # repository-level attribution
 ├── seed-repo.json          # REQUIRED root index (discovery + digests)
 ├── docs/
@@ -59,7 +62,7 @@ repo change:
 ├── rules/
 │   └── health.json         # synced per-product rule table
 ├── terminology/
-│   └── snomed-ips/2026-11/ # pinned IPS lane (not a pack)
+│   └── snomed-ips/2024-12/ # pinned IPS lane (not a pack)
 └── packs/
     └── <publisher>/<pack>/
         ├── manifest.json   # REQUIRED family seed-pack manifest
@@ -106,10 +109,23 @@ Rules:
       "id": "health-core-catalog",
       "path": "packs/neuronection/health-core-catalog",
       "manifest": "packs/neuronection/health-core-catalog/manifest.json",
-      "itemTypes": ["concepts"],
+      "itemTypes": [
+        "concepts",
+        "diseases",
+        "medications",
+        "vaccines",
+        "clinical_event_types",
+        "allergies",
+        "anatomy_structures",
+        "biomarker_states",
+        "default_catalog",
+        "concept_edges",
+        "biomarker_panels",
+        "omb_race_ethnicity"
+      ],
       "license": "CC-BY-4.0",
       "role": "catalog",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "digest": "sha256:…",
       "signature": null
     }
@@ -144,13 +160,13 @@ The pack manifest is the family seed-pack manifest (ADR-0056):
 {
   "id": "health-core-catalog",
   "schema_version": "1.0",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "role": "catalog",
   "license": "CC-BY-4.0",
   "scope": "system",
   "priority": 0,
   "min_app_version": "0.12.2",
-  "description": "Scaffold placeholder; the 412-item catalog lands in P1.3.",
+  "description": "Curated Health Assistant catalog: 12 formats, attributed third-party mappings, no ATC/UMLS/WHO ICD-10.",
   "item_files": [
     { "path": "items/concepts/concepts.json", "sha256": "…" }
   ],

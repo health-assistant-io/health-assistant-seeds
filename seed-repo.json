@@ -13,12 +13,23 @@
       "path": "packs/neuronection/health-core-catalog",
       "manifest": "packs/neuronection/health-core-catalog/manifest.json",
       "itemTypes": [
-        "concepts"
+        "concepts",
+        "diseases",
+        "medications",
+        "vaccines",
+        "clinical_event_types",
+        "allergies",
+        "anatomy_structures",
+        "biomarker_states",
+        "default_catalog",
+        "concept_edges",
+        "biomarker_panels",
+        "omb_race_ethnicity"
       ],
       "license": "CC-BY-4.0",
       "role": "catalog",
-      "version": "0.1.0",
-      "digest": "sha256:3cd71e03b9304853397dea65d608d2204516bae804f9903a577384b606fe1725",
+      "version": "1.0.1",
+      "digest": "sha256:5fd8dd6aef4d4a9f3955268ab19a7569359d76c319c6ac5b63afdfd9bdbc8456",
       "signature": null
     }
   ]

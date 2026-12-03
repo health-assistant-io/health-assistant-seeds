@@ -20,8 +20,8 @@ number.
 - **major** — removed/renamed items, or a breaking item shape (which normally
   also bumps the item `format_version`).
 
-The scaffold placeholder starts at `0.1.0`; the real catalog in P1.3 starts its
-own content history.
+The real catalog starts its own content history at `1.0.0` (P1.3); the
+scaffold `0.1.0` placeholder is not published as a catalog release.
 
 ## Digests
 
@@ -42,8 +42,9 @@ own content history.
 - One immutable tag per release: `v2026.12.03` or `v2026.12.03.2`.
 - Never move or delete a released tag. A correction is a new version + new tag.
 - The app pins a tag/commit; `main` is for review, not for production pinning.
-- The first tag waits for the real catalog (P1.3) and the licence/term clearance
-  (P1.1, P1.8). The scaffold is not tagged as a catalog release.
+- The first tag waits for the licence/term clearance (P1.1, P1.8). `1.0.0` is
+  the first catalog release candidate; the scaffold is not tagged as a catalog
+  release.
 
 ## Additive evolution
 
