@@ -16,7 +16,7 @@
       "seed_key": "race:american-indian-or-alaska-native",
       "code": "1002-5",
       "display": "American Indian or Alaska Native",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -24,7 +24,7 @@
       "seed_key": "race:asian",
       "code": "2028-9",
       "display": "Asian",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -32,7 +32,7 @@
       "seed_key": "race:black-or-african-american",
       "code": "2054-5",
       "display": "Black or African American",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -40,7 +40,7 @@
       "seed_key": "race:native-hawaiian-or-other-pacific-islander",
       "code": "2076-8",
       "display": "Native Hawaiian or Other Pacific Islander",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -48,7 +48,7 @@
       "seed_key": "race:white",
       "code": "2106-3",
       "display": "White",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -56,7 +56,7 @@
       "seed_key": "ethnicity:hispanic-or-latino",
       "code": "2135-2",
       "display": "Hispanic or Latino",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -64,7 +64,7 @@
       "seed_key": "ethnicity:not-hispanic-or-latino",
       "code": "2186-5",
       "display": "Not Hispanic or Latino",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -159,7 +159,7 @@
       "seed_key": "race:american-indian-or-alaska-native",
       "code": "1002-5",
       "display": "American Indian or Alaska Native",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -167,7 +167,7 @@
       "seed_key": "race:asian",
       "code": "2028-9",
       "display": "Asian",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -175,7 +175,7 @@
       "seed_key": "race:black-or-african-american",
       "code": "2054-5",
       "display": "Black or African American",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -183,7 +183,7 @@
       "seed_key": "race:native-hawaiian-or-other-pacific-islander",
       "code": "2076-8",
       "display": "Native Hawaiian or Other Pacific Islander",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -191,7 +191,7 @@
       "seed_key": "race:white",
       "code": "2106-3",
       "display": "White",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     }
@@ -201,7 +201,7 @@
       "seed_key": "ethnicity:hispanic-or-latino",
       "code": "2135-2",
       "display": "Hispanic or Latino",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     },
@@ -209,7 +209,7 @@
       "seed_key": "ethnicity:not-hispanic-or-latino",
       "code": "2186-5",
       "display": "Not Hispanic or Latino",
-      "coding_system": "cdc",
+      "coding_system": "cdc-race-ethnicity",
       "system": "urn:oid:2.16.840.1.113883.6.238",
       "attribution": "CDC"
     }

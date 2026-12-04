@@ -43,7 +43,7 @@ published.
 | ICD-10-CM | CMS/NCHS public domain + CDC conditions | CDC/NCHS | Codes as attributed mappings; FHIR system `http://hl7.org/fhir/sid/icd-10-cm`; labelled per item |
 | CVX | CDC public domain + CDC conditions | CDC | Codes as attributed mappings on vaccine items |
 | HL7 v3 | CC0 1.0 | HL7 (courtesy) | Interpretation and data-absent-reason displays |
-| CDC race/ethnicity/language | CDC public domain + CDC conditions | CDC | OMB labels/code set as attributed mappings |
+| CDC race/ethnicity/language | CDC public domain + CDC conditions | CDC | OMB labels/code set as attributed mappings; coding system id `cdc-race-ethnicity` |
 
 ### SNOMED: IPS, not the International Edition or the GPS
 

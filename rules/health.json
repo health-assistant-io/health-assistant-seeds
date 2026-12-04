@@ -621,10 +621,10 @@
         "code_field": "code",
         "attribution_field": "attribution",
         "systems": [
-          "cdc"
+          "cdc-race-ethnicity"
         ],
         "attributions": {
-          "cdc": [
+          "cdc-race-ethnicity": [
             "CDC"
           ]
         }

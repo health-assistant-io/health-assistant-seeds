@@ -24,7 +24,7 @@ health. A licensed code is an attribute on our item (`coding_system` + `code` +
 | `biomarker_states` | `biomarker-state:` | state vocabulary | SNOMED (IPS), HL7 |
 | `default_catalog` | `biomarker:`, `unit:` | default biomarkers and units | LOINC |
 | `biomarker_panels` | `panel-membership:` | panel membership edges | — |
-| `omb_race_ethnicity` | `race:`, `ethnicity:`, `language:` | OMB pass-through labels | CDC (race/ethnicity) |
+| `omb_race_ethnicity` | `race:`, `ethnicity:`, `language:` | OMB pass-through labels | CDC (race/ethnicity, `cdc-race-ethnicity`) |
 
 ### The two non-`items[]` formats
 
