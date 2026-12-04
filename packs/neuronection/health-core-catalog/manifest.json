@@ -1,7 +1,7 @@
 {
   "id": "health-core-catalog",
   "schema_version": "1.0",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "role": "catalog",
   "license": "CC-BY-4.0",
   "scope": "system",
@@ -61,11 +61,11 @@
   "notices": [
     {
       "path": "NOTICE",
-      "sha256": "d757c93e60cc90b383cd8e320ca6b96af09991e29583e635c7a2cab340f50bff"
+      "sha256": "c5ded70e0aefbbe35324dbec5e3fbc2fec9bf0de6d45971903e23a1059e3d128"
     },
     {
       "path": "THIRD-PARTY-NOTICES",
-      "sha256": "85ec93bed885852c94ae702b99bd742efd2ce980f62f45923510c71c70ad35fe"
+      "sha256": "f08dc4c75f38f64b3a00f591fcef484109b568d0ba140beb29d67436a7f20b5a"
     }
   ],
   "third_party": [
@@ -77,6 +77,26 @@
     {
       "system": "hl7",
       "license": "CC0-1.0",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "loinc",
+      "license": "LOINC License (Regenstrief Institute)",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "icd10cm",
+      "license": "CMS/NCHS public domain (CDC conditions)",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "cvx",
+      "license": "CDC public domain (CDC conditions)",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "cdc-race-ethnicity",
+      "license": "CDC public domain (CDC conditions)",
       "notice": "THIRD-PARTY-NOTICES"
     }
   ]

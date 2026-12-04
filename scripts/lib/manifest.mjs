@@ -158,8 +158,14 @@ export function validateManifest(manifest, path = "manifest.json", options = {})
         if (typeof entry.system !== "string" || !/^[a-z][a-z0-9-]{1,63}$/.test(entry.system)) {
           add(CODES.MANIFEST_INVALID, `third_party system '${entry.system}' must be kebab-case`);
         }
-        if (!LICENSE_ALLOWLIST.includes(entry.license)) {
-          add(CODES.MANIFEST_LICENSE_NOT_ALLOWED, `third_party license '${entry.license}' is not allowed`);
+        // The pack's own `license` must be redistributable (the allowlist above);
+        // a third party's licence is upstream fact, not our choice — the app
+        // manifest contract types it as a plain string. Accept the licence text
+        // (1-120 printable chars) so a pack can state "LOINC License" or a
+        // public-domain notice instead of forcing it into our allowlist.
+        const upstream = typeof entry.license === "string" ? entry.license.trim() : "";
+        if (!upstream || upstream.length > 120 || /[\u0000-\u001f\u007f]/.test(upstream)) {
+          add(CODES.MANIFEST_INVALID, "third_party license must be the upstream licence text (1-120 printable chars)");
         }
         if (!isSafeRelativePath(entry.notice) || entry.notice.startsWith("items/")) {
           add(CODES.PATH_TRAVERSAL, `unsafe third_party notice '${entry.notice}'`);

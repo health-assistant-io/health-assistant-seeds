@@ -195,9 +195,14 @@ The pack manifest is the family seed-pack manifest (ADR-0056):
 - `notices[]` pins each `NOTICE`/`THIRD-PARTY-NOTICES`/`notices/**` file. A
   `NOTICE*` file in the pack root MUST be pinned. A pack with a licensed mapping
   and no pinned notice is refused.
-- `third_party[]` declares the third-party systems the pack carries
-  (`system`, `license`, `notice`); `license` must be on the allowlist. Systems
-  whose terms are not expressible there are named in `THIRD-PARTY-NOTICES`.
+- `third_party[]` declares **every** third-party coding system the pack's items
+  use (`system`, `license`, `notice`). `license` is that system's real upstream
+  licence text (the manifest validator accepts 1–120 printable characters; the
+  pack's own `license` stays on the allowlist). `notice` must name a file
+  pinned in `notices[]`. The repo-owned gate
+  `scripts/checks/pack-content.mjs` refuses an item whose coding system has no
+  entry (`THIRD_PARTY_MISSING`) or an entry whose notice is not pinned
+  (`THIRD_PARTY_NOTICE_UNPINNED`).
 - `min_app_version` is advisory; the app refuses a pack whose `schema_version`/
   `format_version` it cannot parse, regardless.
 
@@ -229,8 +234,13 @@ Every `items/**/<name>.json` file is an envelope:
 - `metadata` MAY carry forward-compatible keys; an item file is one envelope.
 - The `items[]` shape is format-specific and declared by `rules/health.json`
   (prefix, required keys, typed properties, `required_if`, `object_arrays`,
-  `derived_key`, refs, caps, `unknown_keys`, `licensed_terms`). Health tolerates
-  unknown item keys; a new format is additive.
+  `derived_key`, refs, caps, `unknown_keys`, `licensed_terms`). The repo-owned
+  `pack-content.rules.json` additionally declares `derived_views`: it projects a
+  canonical collection (for `default_catalog`, `items[]` filtered by `kind`)
+  into the app-compatible arrays (`units[]`/`biomarkers[]`), and
+  `scripts/checks/pack-content.mjs` refuses any divergence
+  (`DERIVED_VIEW_MISMATCH`). Health tolerates unknown item keys; a new format is
+  additive.
 - A public pack MUST NOT carry `metadata.source_scope: tenant-template` or any
   personal-data/secret-shaped content.
 
@@ -352,7 +362,8 @@ refuse the repository with a clear message.
 - [ ] `manifest.json` `id`/`version`/`license`/`role`/`scope`/`priority` correct.
 - [ ] Every item file pinned in `item_files` with its raw sha256.
 - [ ] `NOTICE` and `THIRD-PARTY-NOTICES` pinned in `notices` when present.
-- [ ] `third_party[]` accurate; per-system attribution on licensed terms.
+- [ ] `third_party[]` declares every coding system the items use, with its real
+      licence and a pinned notice; per-system attribution on licensed terms.
 - [ ] Index entry updated with `itemTypes`, `role`, `version`, wire digest.
 - [ ] `node scripts/validate.mjs --repo . --product health` green.
 - [ ] `node scripts/validate.mjs --check-checksum --repo .` green.

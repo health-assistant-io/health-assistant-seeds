@@ -6,7 +6,7 @@ rows) and published as one digest-pinned pack.
 
 - Publisher: `neuronection`
 - Pack id: `health-core-catalog`
-- Version: `1.0.1`
+- Version: `1.0.2`
 - Role: `catalog` (system scope, priority 0)
 - Licence: `CC-BY-4.0` (our content only; see `NOTICE`)
 - Formats: all 12 health item formats (v1)
@@ -60,11 +60,15 @@ descriptions, seed keys and relationships remain ours under `CC-BY-4.0`.
 - **CDC race/ethnicity** — CDC; OMB race/ethnicity labels and code set with
   coding system id `cdc-race-ethnicity`.
 
-`third_party[]` in the manifest lists the allowlist-expressible systems
-(SNOMED via `CC-BY-4.0`, HL7 v3 via `CC0-1.0`). LOINC, ICD-10-CM, CVX and the
-CDC lists carry terms that are not in the family manifest allowlist; they are
-recorded in `THIRD-PARTY-NOTICES` rather than forced into a false SPDX value
-(see `docs/licensing.md`).
+`third_party[]` in the manifest lists **every** system the pack uses, with that
+system's real licence text and `THIRD-PARTY-NOTICES` as the notice reference:
+SNOMED (`CC-BY-4.0`), HL7 v3 (`CC0-1.0`), LOINC (`LOINC License`, Regenstrief
+Institute), ICD-10-CM (`CMS/NCHS public domain` with the CDC conditions), CVX
+(`CDC public domain` with the CDC conditions) and CDC race/ethnicity (`CDC
+public domain` with the CDC conditions). The repository gate refuses an item
+whose coding system has no `third_party[]` entry. The pack `license` covers our
+content only; the third-party terms are never relicensed (see
+`docs/licensing.md`).
 
 ## P1.3 data corrections in this version
 
@@ -95,12 +99,12 @@ recorded in `THIRD-PARTY-NOTICES` rather than forced into a false SPDX value
 - **Edges only between our concepts.** Every `concept_edges` endpoint resolves
   to a Neuronection-authored concept, anatomy node, biomarker, medication or
   vaccine; no edge targets a licensed concept.
-- **The two non-`items[]` formats.** `default_catalog` keeps
-  `units[]`/`biomarkers[]` and `omb_race_ethnicity` keeps
-  `races[]`/`ethnicities[]`/`languages[]` for the app parser, and each also
-  carries a canonical `items[]` projection for the repository rule engine. The
-  projection is generated from the named collections; see
-  `docs/formats/index.md`.
+- **The two non-`items[]` formats.** For `default_catalog`, `items[]` is the
+  canonical representation (each row tagged `kind: "unit" | "biomarker"`); the
+  app-compatible `units[]`/`biomarkers[]` arrays are its projection and the
+  repo-owned `scripts/checks/pack-content.mjs` gate refuses any divergence.
+  `omb_race_ethnicity` keeps its app collections plus the canonical `items[]`
+  projection. See `docs/formats/index.md`.
 
 ## IPS extract coverage
 

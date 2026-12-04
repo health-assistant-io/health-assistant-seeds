@@ -10,7 +10,7 @@ The **packs** are data only. This repository also carries the validator, the
 terminology lane, CI and docs as tooling; Health Assistant never executes
 repository content.
 
-> **Status: catalog content (plan 80, P1.3).** `health-core-catalog` v1.0.1 is
+> **Status: catalog content (plan 80, P1.3).** `health-core-catalog` v1.0.2 is
 > the real 397-entry catalog generated from the current system seed tree: all 12
 > health formats, graph edges, panels, vaccine links and the OMB pass-through.
 > It carries the IPS 2024-12 attribution for SNOMED terms; the pinned IPS
@@ -26,7 +26,7 @@ repository content.
 
 | Pack | Version | Role | Formats | Licence | Items |
 |---|---|---|---|---|---|
-| `health-core-catalog` | 1.0.1 | `catalog` | all 12 health formats (v1) | CC-BY-4.0 | 397 curated entries |
+| `health-core-catalog` | 1.0.2 | `catalog` | all 12 health formats (v1) | CC-BY-4.0 | 397 curated entries |
 
 The pack lives at `packs/neuronection/health-core-catalog/`; the root index is
 `seed-repo.json`.
@@ -64,10 +64,14 @@ short:
   every item file and every `NOTICE*` that must travel with the pack.
 - `packs/<publisher>/<pack>/items/<format>/…` — item envelopes (`format` +
   `format_version`).
-- `packs/<publisher>/<pack>/THIRD-PARTY-NOTICES` — per-system terms.
+- `packs/<publisher>/<pack>/THIRD-PARTY-NOTICES` — per-system terms; the
+  manifest `third_party[]` declares every system the items use and the gate
+  refuses an undeclared one.
 - `terminology/` — the pinned terminology lane (not a pack).
 - `scripts/validate.mjs` — repo-level validation (no network).
 - `rules/health.json` — the per-product item format rules (synced; never edit).
+- `scripts/checks/pack-content.mjs` + `pack-content.rules.json` — repo-owned
+  third-party coverage and one-shape `default_catalog` gates (not synced).
 
 The layout is versioned on three axes — repo `schemaVersion`, pack
 `schema_version`, item `format_version` — so new formats are additive.
@@ -91,9 +95,11 @@ The layout is versioned on three axes — repo `schemaVersion`, pack
 
 Per-format docs are being completed in P1.4; the rule table in
 `rules/health.json` is the current authority for keys and seed-key prefixes; see
-[`docs/formats/index.md`](docs/formats/index.md). The two non-`items[]` formats
-(`default_catalog`, `omb_race_ethnicity`) carry the app's named collections plus
-a canonical `items[]` projection for the repository rule engine.
+[`docs/formats/index.md`](docs/formats/index.md). `default_catalog` keeps
+`items[]` canonical; the repo-owned `pack-content.rules.json` projects the app's
+`units[]`/`biomarkers[]` and the gate refuses any divergence.
+`omb_race_ethnicity` carries the app's named collections plus a canonical
+`items[]` projection.
 
 ## Licensing
 

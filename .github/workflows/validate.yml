@@ -22,6 +22,10 @@ jobs:
         run: node scripts/validate.mjs --repo . --product health
       - name: Check the vendored validator was not edited
         run: node scripts/validate.mjs --check-checksum --repo .
+      - name: Pack-content gates (third-party coverage + one default-catalog shape)
+        run: node scripts/checks/pack-content.mjs --repo .
+      - name: Pack-content gate self-test (red then green)
+        run: node scripts/selftest-pack-content.mjs
       - name: Verify the pinned IPS extract
         run: (cd terminology/snomed-ips/2024-12 && sha256sum -c SHA256SUMS)
       - name: Audit SNOMED codes against the pinned IPS extract

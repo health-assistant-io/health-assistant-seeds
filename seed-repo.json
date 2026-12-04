@@ -28,8 +28,8 @@
       ],
       "license": "CC-BY-4.0",
       "role": "catalog",
-      "version": "1.0.1",
-      "digest": "sha256:424cc6a1a4cacf558058fa38fd1f3db9851416a9d8ed01dc4bd34f0a82cfccbc",
+      "version": "1.0.2",
+      "digest": "sha256:1b2f48d51ad7d6245e43914029f0da77e480afdb9534975da659a1fae8d60109",
       "signature": null
     }
   ]

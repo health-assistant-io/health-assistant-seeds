@@ -1,0 +1,86 @@
+{
+  "contract": "pack-content-rules",
+  "schema": 1,
+  "coding_system_fields": [
+    "coding_system",
+    "standard_system",
+    "system"
+  ],
+  "ignore_systems": [
+    "custom",
+    "custom-state"
+  ],
+  "ignore_system_prefixes": [
+    "urn:uuid:health-assistant:"
+  ],
+  "system_aliases": [
+    {
+      "id": "cdc-race-ethnicity",
+      "match": [
+        "cdc-race-ethnicity",
+        "2.16.840.1.113883.6.238"
+      ]
+    },
+    {
+      "id": "icd10cm",
+      "match": [
+        "icd10cm",
+        "icd-10-cm"
+      ]
+    },
+    {
+      "id": "snomed",
+      "match": [
+        "snomed",
+        "snomed.info/sct"
+      ]
+    },
+    {
+      "id": "loinc",
+      "match": [
+        "loinc",
+        "loinc.org"
+      ]
+    },
+    {
+      "id": "cvx",
+      "match": [
+        "cvx",
+        "fhir/sid/cvx"
+      ]
+    },
+    {
+      "id": "hl7",
+      "match": [
+        "hl7",
+        "terminology.hl7.org"
+      ]
+    }
+  ],
+  "derived_views": {
+    "default_catalog": [
+      {
+        "field": "units",
+        "from": "items",
+        "filter": {
+          "field": "kind",
+          "equals": "unit"
+        },
+        "omit": [
+          "kind"
+        ]
+      },
+      {
+        "field": "biomarkers",
+        "from": "items",
+        "filter": {
+          "field": "kind",
+          "equals": "biomarker"
+        },
+        "omit": [
+          "kind"
+        ]
+      }
+    ]
+  }
+}

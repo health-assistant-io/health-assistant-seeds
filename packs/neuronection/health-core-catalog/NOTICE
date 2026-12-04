@@ -12,7 +12,10 @@ Attribution: Neuronection, https://neuronection.com.
 
 The pack's `manifest.json` `license` field is authoritative for our content. It
 does not relicense any third-party terminology; each system keeps its own terms
-and attribution. The per-system notices travel in THIRD-PARTY-NOTICES.
+and attribution. The manifest's `third_party[]` block names every system the
+catalog uses, with that system's real licence and this pack's
+THIRD-PARTY-NOTICES as the notice reference. The per-system notices travel in
+THIRD-PARTY-NOTICES.
 
 Third-party terminology referenced by the catalog (carried as attributed
 mappings, never as copied records):

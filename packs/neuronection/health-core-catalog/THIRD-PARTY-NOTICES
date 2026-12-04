@@ -6,11 +6,15 @@ attributed mapping on a Neuronection-authored item; the pack never reproduces a
 third-party record, extract or hierarchy. The pack licence covers our content
 only.
 
-The manifest `third_party[]` lists only the systems whose licence is expressible
-in the family allowlist — SNOMED IPS (`CC-BY-4.0`) and HL7 v3 (`CC0-1.0`). The
-systems below whose terms are not expressible in that allowlist (LOINC,
-ICD-10-CM, CVX, CDC lists) are recorded here, as required by
-`docs/licensing.md`; they are not forced into a false SPDX value.
+The manifest `third_party[]` lists **every** system this pack uses, with that
+system's real licence text and this notice file as its notice reference. The
+pack `license` covers Neuronection's content only and never relicenses a system.
+Systems and licences: `snomed` (CC BY 4.0), `hl7` (CC0 1.0), `loinc` (LOINC
+License, Regenstrief Institute), `icd10cm` (CMS/NCHS public domain with the CDC
+conditions), `cvx` (CDC public domain with the CDC conditions) and
+`cdc-race-ethnicity` (CDC public domain with the CDC conditions). The repository
+gate refuses an item whose coding system has no `third_party[]` entry. The full
+terms follow.
 
 1. SNOMED IPS Terminology — release 2024-12
    Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)

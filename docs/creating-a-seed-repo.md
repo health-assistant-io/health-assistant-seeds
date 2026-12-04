@@ -101,8 +101,9 @@ match.
 - `license`: one of the allowlist; it covers our content only.
 - `item_files[].sha256`: the raw sha256 of the item file.
 - `notices[].sha256`: the raw sha256 of the notice file.
-- `third_party[]`: only systems whose licence is on the allowlist; record the
-  others in `THIRD-PARTY-NOTICES`.
+- `third_party[]`: one entry per coding system the items use, with that
+  system's real licence text and a pinned notice. The repo-owned gate refuses an
+  item whose system has no entry.
 - `version`: bump semver on every content/notice change.
 
 ## 5. Write the item envelope
