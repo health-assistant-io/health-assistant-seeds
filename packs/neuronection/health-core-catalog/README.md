@@ -52,7 +52,8 @@ descriptions, seed keys and relationships remain ours under `CC-BY-4.0`.
 - **CVX** — CDC; 7 vaccine codes.
 - **HL7 v3** — CC0 1.0, courtesy attribution `HL7`; interpretation and
   data-absent-reason states.
-- **CDC race/ethnicity** — CDC; OMB race/ethnicity labels and code set.
+- **CDC race/ethnicity** — CDC; OMB race/ethnicity labels and code set with
+  coding system id `cdc-race-ethnicity`.
 
 `third_party[]` in the manifest lists the allowlist-expressible systems
 (SNOMED via `CC-BY-4.0`, HL7 v3 via `CC0-1.0`). LOINC, ICD-10-CM, CVX and the

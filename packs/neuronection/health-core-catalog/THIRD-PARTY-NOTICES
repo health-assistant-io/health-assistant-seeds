@@ -56,8 +56,8 @@ ICD-10-CM, CVX, CDC lists) are recorded here, as required by
 6. CDC race, ethnicity and language lists
    Licence: CDC public domain, with the CDC conditions of use.
    https://www.cdc.gov/
-   Attribution: CDC. The OMB categories are carried as labels; the code set is
-   attributed.
+   Attribution: CDC. Coding system id: `cdc-race-ethnicity` (the app registry
+   id). The OMB categories are carried as labels; the code set is attributed.
 
 Not included in this pack
 - ATC (WHOCC): the terms prohibit copying and distribution and changing the

@@ -55,7 +55,7 @@
     },
     {
       "path": "items/omb_race_ethnicity/omb_race_ethnicity.json",
-      "sha256": "639a9508bc27a42ac2dbbe1664b4ddf93e92b7e21dbca31a0b0acd1c766a11ac"
+      "sha256": "972a67ad037343253c21e3962b8c56f0b17eff1ca81b4c8ad0bd9cef8db71f21"
     }
   ],
   "notices": [
@@ -65,7 +65,7 @@
     },
     {
       "path": "THIRD-PARTY-NOTICES",
-      "sha256": "7acfa9eca72140d758a4c29a660dd625df630e035070e915cad80dede226b2a8"
+      "sha256": "95ce74d403ff1abdc71dee13dc5291d4757e8b438bee05ec95af8ff42aef446d"
     }
   ],
   "third_party": [
