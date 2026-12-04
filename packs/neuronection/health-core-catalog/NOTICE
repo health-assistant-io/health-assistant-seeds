@@ -22,8 +22,10 @@ mappings, never as copied records):
   terminology lane (`terminology/snomed-ips/2024-12/`), never in this pack.
 - HL7 v3 — CC0 1.0 (courtesy attribution HL7).
 - LOINC — LOINC License, attribution Regenstrief Institute. The pack carries the
-  10 LOINC biomarker codes as attributed mappings; the four former `LP…` panel
-  identities are dropped, so no LOINC part code is used as a concept identity.
+  10 LOINC biomarker codes; the app's `BiomarkerCreate` schema has no per-item
+  attribution field, so this pack-level notice is the attribution. The four
+  former `LP…` panel identities are dropped, so no LOINC part code is used as a
+  concept identity.
 - ICD-10-CM — CMS/NCHS public domain with the CDC conditions, attribution
   CDC/NCHS. All 57 diagnosis entries are labelled `icd10cm` with the CM FHIR
   system `http://hl7.org/fhir/sid/icd-10-cm`; WHO ICD-10 is an operator

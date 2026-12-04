@@ -39,7 +39,7 @@ published.
 | System | Licence | Attribution | How it appears |
 |---|---|---|---|
 | SNOMED IPS Terminology 2024-12 | CC BY 4.0 | SNOMED International | Codes + terms as attributed mappings; the unmodified release is the repo lane asset `terminology/snomed-ips/2024-12/` |
-| LOINC | LOINC License (Regenstrief) | Regenstrief Institute | Codes as attributed mappings; no field/name changes; LP codes only inside their LOINC terms; display name with any extracted code |
+| LOINC | LOINC License (Regenstrief) | Regenstrief Institute | Codes; per-item attribution where the item schema allows it, pack-level `THIRD-PARTY-NOTICES` for `default_catalog` biomarkers (the app's `BiomarkerCreate` forbids the extra field); no field/name changes; LP codes only inside their LOINC terms; display name with any extracted code |
 | ICD-10-CM | CMS/NCHS public domain + CDC conditions | CDC/NCHS | Codes as attributed mappings; FHIR system `http://hl7.org/fhir/sid/icd-10-cm`; labelled per item |
 | CVX | CDC public domain + CDC conditions | CDC | Codes as attributed mappings on vaccine items |
 | HL7 v3 | CC0 1.0 | HL7 (courtesy) | Interpretation and data-absent-reason displays |
@@ -91,7 +91,10 @@ unmodified in its lane and its package files are pinned by
 Free with conditions. Do not change field names or contents; LOINC part (LP)
 codes are used only inside their LOINC terms; a LOINC display name is carried
 with any extracted code. Our own concept names are ours; a LOINC code is an
-attribute.
+attribute. The `default_catalog` biomarkers carry `coding_system`/`code`
+without a per-item `attribution` field because the app's `BiomarkerCreate`
+schema forbids extras; the pack-level `THIRD-PARTY-NOTICES` carries the
+Regenstrief Institute attribution.
 
 ### ICD-10-CM
 

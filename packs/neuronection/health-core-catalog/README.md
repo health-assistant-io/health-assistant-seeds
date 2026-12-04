@@ -37,15 +37,20 @@ and requires an admin to approve the exact digest before apply.
 
 ## Licensing and attribution
 
-Every third-party code is an **attributed mapping** on a Neuronection-authored
-item (`coding_system`/`system` + `code` + `attribution`); the pack never
+Most third-party codes are **attributed mappings** on a Neuronection-authored
+item (`coding_system`/`system` + `code` + `attribution`). The `default_catalog`
+biomarkers are the exception: the app's `BiomarkerCreate` schema forbids per-item
+extras, so they carry `coding_system`/`code` and rely on this pack's
+`NOTICE`/`THIRD-PARTY-NOTICES` for the LOINC attribution. The pack never
 contains a copied third-party record, extract or hierarchy. Our names,
 descriptions, seed keys and relationships remain ours under `CC-BY-4.0`.
 
 - **SNOMED IPS Terminology 2024-12** — CC BY 4.0, attribution
   `SNOMED International`. The unmodified release is a repository lane asset
   (`terminology/snomed-ips/2024-12/`), never a pack item.
-- **LOINC** — Regenstrief Institute; 10 biomarker codes. The four former `LP…`
+- **LOINC** — Regenstrief Institute; 10 biomarker codes. The app's
+  `BiomarkerCreate` schema has no per-item attribution field, so the pack-level
+  `THIRD-PARTY-NOTICES` carries the LOINC attribution. The four former `LP…`
   panel identities are dropped, so no LOINC part code is a concept identity.
 - **ICD-10-CM** — CDC/NCHS; all 57 diagnosis entries use `icd10cm` with the CM
   FHIR system `http://hl7.org/fhir/sid/icd-10-cm`.
