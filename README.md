@@ -104,7 +104,9 @@ content only and never relicenses third-party terminology.
 Terminology is **IPS-first**: SNOMED IPS Terminology 2024-12 under CC BY 4.0
 (with attribution); open ontologies fill gaps. The default catalog ships our
 content plus LOINC, ICD-10-CM, CVX, HL7 v3 and the CDC race/ethnicity/language
-lists as attributed mappings. It ships **no ATC** content, no UMLS, no GPS
+lists as codes with attribution; LOINC `default_catalog` biomarker attribution is
+carried by the pack notice, not a per-item field. It ships **no ATC** content, no
+UMLS, no GPS
 extract and no WHO ICD-10. See [`docs/licensing.md`](docs/licensing.md) and
 [`NOTICE`](NOTICE).
 

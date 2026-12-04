@@ -30,9 +30,10 @@ ICD-10-CM, CVX, CDC lists) are recorded here, as required by
    Conditions include: do not change the field names or contents of LOINC
    records; LOINC part (LP) codes are used only inside their LOINC terms; a
    LOINC display name is carried with any extracted LOINC code. LOINC codes are
-   attributed mappings on our items. The pack keeps the 10 LOINC biomarker
-   codes; the four former `LP…` panel identities are dropped and are no longer
-   concept identities.
+   carried on our items; the pack-level notice is the attribution because the
+   app's `BiomarkerCreate` schema has no per-item attribution field. The pack
+   keeps the 10 LOINC biomarker codes; the four former `LP…` panel identities
+   are dropped and are no longer concept identities.
 
 3. ICD-10-CM
    Licence: CMS/NCHS public domain, with the CDC conditions of use.

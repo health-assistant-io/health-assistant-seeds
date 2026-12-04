@@ -43,7 +43,7 @@
     },
     {
       "path": "items/default_catalog/default_catalog.json",
-      "sha256": "ea520e19a5ff37173496f73c8dd29d2971985f790a3c7f3f1c6fb00df6d61ff2"
+      "sha256": "302386a53f1674b117e507f7d66c11f25c81a2b85b393fb6373738306c9eb946"
     },
     {
       "path": "items/concept_edges/concept_edges.json",
@@ -61,11 +61,11 @@
   "notices": [
     {
       "path": "NOTICE",
-      "sha256": "297237275d57033e4f53e24bc1c53f50973d6624f668622098abb72dfdcb2e7d"
+      "sha256": "d757c93e60cc90b383cd8e320ca6b96af09991e29583e635c7a2cab340f50bff"
     },
     {
       "path": "THIRD-PARTY-NOTICES",
-      "sha256": "95ce74d403ff1abdc71dee13dc5291d4757e8b438bee05ec95af8ff42aef446d"
+      "sha256": "85ec93bed885852c94ae702b99bd742efd2ce980f62f45923510c71c70ad35fe"
     }
   ],
   "third_party": [

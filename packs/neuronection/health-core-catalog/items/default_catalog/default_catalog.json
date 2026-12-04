@@ -78,9 +78,7 @@
       ],
       "info": "Measures blood sugar levels after fasting.",
       "reference_range_min": 3.9,
-      "reference_range_max": 5.5,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 5.5
     },
     {
       "kind": "biomarker",
@@ -97,9 +95,7 @@
         "TC"
       ],
       "reference_range_min": null,
-      "reference_range_max": 5.2,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 5.2
     },
     {
       "kind": "biomarker",
@@ -129,9 +125,7 @@
           "high": 2.0,
           "text": "≥ 1.2 mmol/L (protective)"
         }
-      ],
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      ]
     },
     {
       "kind": "biomarker",
@@ -147,9 +141,7 @@
         "LDL-C"
       ],
       "reference_range_min": null,
-      "reference_range_max": 2.6,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 2.6
     },
     {
       "kind": "biomarker",
@@ -165,9 +157,7 @@
         "Trig"
       ],
       "reference_range_min": null,
-      "reference_range_max": 1.7,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 1.7
     },
     {
       "kind": "biomarker",
@@ -197,9 +187,7 @@
           "high": 155,
           "text": "Adult female: 120–155 g/L"
         }
-      ],
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      ]
     },
     {
       "kind": "biomarker",
@@ -215,9 +203,7 @@
         "Leukocytes"
       ],
       "reference_range_min": 4.0,
-      "reference_range_max": 11.0,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 11.0
     },
     {
       "kind": "biomarker",
@@ -233,9 +219,7 @@
         "Thrombocytes"
       ],
       "reference_range_min": 150,
-      "reference_range_max": 400,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 400
     },
     {
       "kind": "biomarker",
@@ -265,9 +249,7 @@
           "high": 90,
           "text": "Adult female: 45–90 µmol/L"
         }
-      ],
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      ]
     },
     {
       "kind": "biomarker",
@@ -291,9 +273,7 @@
           "high": 5.7,
           "text": "Pediatric (0–18 y): 0.7–5.7 mIU/L"
         }
-      ],
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      ]
     }
   ],
   "units": [
@@ -357,9 +337,7 @@
       ],
       "info": "Measures blood sugar levels after fasting.",
       "reference_range_min": 3.9,
-      "reference_range_max": 5.5,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 5.5
     },
     {
       "seed_key": "biomarker:cholesterol-total",
@@ -375,9 +353,7 @@
         "TC"
       ],
       "reference_range_min": null,
-      "reference_range_max": 5.2,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 5.2
     },
     {
       "seed_key": "biomarker:cholesterol-hdl",
@@ -406,9 +382,7 @@
           "high": 2.0,
           "text": "≥ 1.2 mmol/L (protective)"
         }
-      ],
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      ]
     },
     {
       "seed_key": "biomarker:cholesterol-ldl",
@@ -423,9 +397,7 @@
         "LDL-C"
       ],
       "reference_range_min": null,
-      "reference_range_max": 2.6,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 2.6
     },
     {
       "seed_key": "biomarker:triglycerides",
@@ -440,9 +412,7 @@
         "Trig"
       ],
       "reference_range_min": null,
-      "reference_range_max": 1.7,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 1.7
     },
     {
       "seed_key": "biomarker:hemoglobin",
@@ -471,9 +441,7 @@
           "high": 155,
           "text": "Adult female: 120–155 g/L"
         }
-      ],
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      ]
     },
     {
       "seed_key": "biomarker:wbc",
@@ -488,9 +456,7 @@
         "Leukocytes"
       ],
       "reference_range_min": 4.0,
-      "reference_range_max": 11.0,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 11.0
     },
     {
       "seed_key": "biomarker:platelets",
@@ -505,9 +471,7 @@
         "Thrombocytes"
       ],
       "reference_range_min": 150,
-      "reference_range_max": 400,
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      "reference_range_max": 400
     },
     {
       "seed_key": "biomarker:creatinine",
@@ -536,9 +500,7 @@
           "high": 90,
           "text": "Adult female: 45–90 µmol/L"
         }
-      ],
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      ]
     },
     {
       "seed_key": "biomarker:tsh",
@@ -561,9 +523,7 @@
           "high": 5.7,
           "text": "Pediatric (0–18 y): 0.7–5.7 mIU/L"
         }
-      ],
-      "system": "http://loinc.org",
-      "attribution": "Regenstrief Institute"
+      ]
     }
   ]
 }

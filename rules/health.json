@@ -540,24 +540,7 @@
             "name"
           ]
         }
-      ],
-      "licensed_terms": {
-        "fields": [
-          "name",
-          "info"
-        ],
-        "system_field": "coding_system",
-        "code_field": "code",
-        "attribution_field": "attribution",
-        "systems": [
-          "loinc"
-        ],
-        "attributions": {
-          "loinc": [
-            "Regenstrief Institute"
-          ]
-        }
-      }
+      ]
     },
     "biomarker_panels": {
       "format_version": 1,
