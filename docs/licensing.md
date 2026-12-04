@@ -23,10 +23,16 @@ The family allowlist, enforced by the validator and the app:
 - `CC0-1.0`
 - `MIT`
 
-A manifest `third_party[].license` must also be on this list. Systems whose
-licence is not expressible here (LOINC, ICD-10-CM, CVX, CDC lists) are recorded
-in the pack's `THIRD-PARTY-NOTICES` instead; they are not forced into a false
-SPDX value.
+The allowlist applies to the **pack's own** `manifest.license` and
+`metadata.license`; it does not relicense third-party terminology. A manifest
+`third_party[].license` carries that system's real upstream licence text
+(`LOINC License`, `CMS/NCHS public domain (CDC conditions)`, `CC-BY-4.0`,
+`CC0-1.0`, …) and points at the pinned notice file. The validator accepts any
+trimmed 1–120-character printable string there, while the pack's own licence
+stays on the allowlist. Every coding system an item uses must have a
+`third_party[]` entry; the repo-owned gate `scripts/checks/pack-content.mjs`
+refuses a pack that omits one (`THIRD_PARTY_MISSING`) or whose notice is not
+pinned in `notices[]` (`THIRD_PARTY_NOTICE_UNPINNED`).
 
 Not allowed for a public pack: "personal use only", "no redistribution", "all
 rights reserved", unknown/`NOASSERTION`, or any licence that forbids derivative

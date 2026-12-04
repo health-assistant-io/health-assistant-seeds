@@ -33,8 +33,11 @@ collections (`units[]`/`biomarkers[]` and `races[]`/`ethnicities[]`/`languages[]
 so the current app parser can consume them. Each file also carries a canonical
 `items[]` projection of the same entries for the repository rule engine: a unit
 or biomarker item is tagged `kind: "unit" | "biomarker"`; an OMB item is the
-`race:`/`ethnicity:`/`language:` row. The projection is generated from the named
-collections and must stay in sync with them.
+`race:`/`ethnicity:`/`language:` row. For `default_catalog`, `items[]` is the
+single source of truth: the repo-owned `pack-content.rules.json` declares
+`derived_views` and `scripts/checks/pack-content.mjs` projects
+`units[]`/`biomarkers[]` from `items[]`, refusing any difference
+(`DERIVED_VIEW_MISMATCH`). The app shape is unchanged.
 
 Licensed-term attribution is enforced per system by the rule table
 (`licensed_terms.attributions`). Under the pinned IPS lane the SNOMED attribution
@@ -67,5 +70,6 @@ licence; `dataset_vintage` is `YYYY-MM-DD`. A public pack must not carry
 
 A new format is additive: add `items/<format>/` with `format_version: 1`, a rule
 entry in `rules/health.json` (in the canonical `dev/contracts/seed-repo/`, then
-sync), a format doc here, and the item content. The repository layout does not
-change.
+sync), a `derived_views` entry in the repo-owned `pack-content.rules.json` when
+the format has a second representation, a format doc here, and the item content.
+The repository layout does not change.

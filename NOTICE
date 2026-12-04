@@ -7,7 +7,9 @@ Licence summary
 - Neuronection's pack data is CC-BY-4.0 (LICENSE-DATA); each pack's
   manifest.json `license` field is authoritative for that pack's own content.
 - Third-party terminology keeps its own terms and attribution. The pack licence
-  does not relicense it.
+  does not relicense it. Each pack's `manifest.json` `third_party[]` names every
+  system it uses, with that system's real licence text and the pinned notice
+  file.
 
 SNOMED IPS Terminology — release 2024-12
 - Product: SNOMED International Patient Summary (IPS) Terminology.
