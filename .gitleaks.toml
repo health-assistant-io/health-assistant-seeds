@@ -1,0 +1,6 @@
+# Gitleaks config for a public seed-data repo: extend the default ruleset.
+# No allowlist is needed — the repository carries no credential fixtures.
+title = "health-assistant-seeds gitleaks"
+
+[extend]
+useDefault = true
