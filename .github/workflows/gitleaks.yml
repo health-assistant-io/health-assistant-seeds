@@ -1,0 +1,44 @@
+name: gitleaks
+
+# Family secret scan for public seed-data repos. The gitleaks version, release
+# URL and tarball SHA-256 are read from the vendored pin at
+# .github/gitleaks-pin.json; the tarball is verified before extraction.
+# Full history, push/PR/weekly, redacted output, and the repo's .gitleaks.toml.
+# This replaces the in-workflow job that used to live in validate.yml, so the
+# seed repo has exactly one secret scan.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - name: Run gitleaks
+        run: |
+          set -euo pipefail
+          eval "$(python3 - <<'PY'
+          import json
+          with open(".github/gitleaks-pin.json", encoding="utf-8") as fh:
+              pin = json.load(fh)
+          print(f"VERSION={pin['version']}")
+          print(f"URL={pin['url']}")
+          print(f"SHA256={pin['sha256']}")
+          PY
+          )"
+          echo "gitleaks ${VERSION} (pinned)"
+          curl -fsSL "$URL" -o gitleaks.tgz
+          echo "$SHA256  gitleaks.tgz" | sha256sum -c -
+          tar -xzf gitleaks.tgz gitleaks
+          ./gitleaks detect --source . --redact -v --config .gitleaks.toml
