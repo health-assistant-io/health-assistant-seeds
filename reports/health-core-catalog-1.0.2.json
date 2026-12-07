@@ -118,5 +118,11 @@
     "keep": 57,
     "map": 0,
     "remove": 0
+  },
+  "change_summary": {
+    "from_version": "1.0.1",
+    "item_files_changed": 0,
+    "item_files_identical_to": "v2026.12.04.2",
+    "note": "1.0.2 changes attribution metadata only: the manifest's version, four third_party[] entries and the notice pins, plus the NOTICE/THIRD-PARTY-NOTICES/README text. All 12 item files are byte-identical to v2026.12.04.2, so an install of either tag produces the same catalog."
   }
 }
