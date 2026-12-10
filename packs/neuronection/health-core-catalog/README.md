@@ -6,11 +6,11 @@ rows) and published as one digest-pinned pack.
 
 - Publisher: `neuronection`
 - Pack id: `health-core-catalog`
-- Version: `1.0.2`
+- Version: `1.1.0`
 - Role: `catalog` (system scope, priority 0)
 - Licence: `CC-BY-4.0` (our content only; see `NOTICE`)
 - Formats: all 12 health item formats (v1)
-- Entries: 397 curated entries across 12 item files
+- Entries: 451 curated entries across 12 item files
 - Notices: `NOTICE` and `THIRD-PARTY-NOTICES` (both pinned by the manifest)
 
 The item files live under `items/<format>/<format>.json`; the manifest pins
@@ -29,8 +29,8 @@ and requires an admin to approve the exact digest before apply.
 | `allergies` | 18 | own-authored allergen catalog |
 | `clinical_event_types` | 9 | longitudinal event blueprints |
 | `anatomy_structures` | 54 | SNOMED codes as attributed mappings |
-| `biomarker_states` | 22 | HL7 v3 / SNOMED / custom codes |
-| `default_catalog` | 17 | 7 units + 10 LOINC-coded biomarkers |
+| `biomarker_states` | 40 | HL7 v3 / SNOMED / custom codes |
+| `default_catalog` | 53 | 20 units + 33 biomarkers (11 LOINC-coded, 22 app-owned `custom`) |
 | `concept_edges` | 129 | edges between our concepts/anatomy/biomarkers/medications |
 | `biomarker_panels` | 7 | panel memberships |
 | `omb_race_ethnicity` | 24 | 5 races + 2 ethnicities + 17 languages |
@@ -48,7 +48,7 @@ descriptions, seed keys and relationships remain ours under `CC-BY-4.0`.
 - **SNOMED IPS Terminology 2024-12** — CC BY 4.0, attribution
   `SNOMED International`. The unmodified release is a repository lane asset
   (`terminology/snomed-ips/2024-12/`), never a pack item.
-- **LOINC** — Regenstrief Institute; 10 biomarker codes. The app's
+- **LOINC** — Regenstrief Institute; 11 biomarker codes. The app's
   `BiomarkerCreate` schema has no per-item attribution field, so the pack-level
   `THIRD-PARTY-NOTICES` carries the LOINC attribution. The four former `LP…`
   panel identities are dropped, so no LOINC part code is a concept identity.
@@ -78,7 +78,7 @@ content only; the third-party terms are never relicensed (see
 - **No LOINC part identities.** `concept:lipid-panel`,
   `concept:blood-pressure-panel`, `concept:cbc-panel` and
   `concept:basic-metabolic-panel` keep their own names but no `LP…` code. The
-  10 LOINC biomarker codes stay as attributed mappings.
+  11 LOINC biomarker codes stay as attributed mappings.
 - **Open-ontology gaps.** The rule table recognises NCIt, MONDO, DOID, Uberon
   and MAxO as attributed systems. No open-ontology code is invented; the
   catalog carries none that the source does not already have.
@@ -105,6 +105,32 @@ content only; the third-party terms are never relicensed (see
   repo-owned `scripts/checks/pack-content.mjs` gate refuses any divergence.
   `omb_race_ethnicity` keeps its app collections plus the canonical `items[]`
   projection. See `docs/formats/index.md`.
+
+## 1.1.0 additions: Health Connect types
+
+The Android companion reads Health Connect record classes and emits one bridge
+record per field. This version seeds the 18 record classes / 23 emitted fields
+from `docs/HEALTH_CONNECT_TYPE_MAP.md` in the app repo so a fresh install maps
+every type without a tenant-scoped definition.
+
+A **minor** bump under `docs/versioning.md` (additive items, no shape change).
+`min_app_version` stays `0.12.2`: `STATE` biomarkers with an inline
+`allowed_states` import have been supported since app `0.10.0`, below the
+pack's minimum, so the floor does not move.
+
+- **13 units** — `bpm`, `ms`, `mL/min/kg`, `min`, `kcal`, `m/s`, `W`, `count`,
+  `kg`, `kcal/day`, `g`, `L`, `d` (`%` already existed).
+- **23 biomarker definitions** — 20 quantity + 3 state. Only
+  `resting-heart-rate` carries a LOINC code (`40443-4`); every other row uses
+  the app-owned `custom` coding system with an `ha-*` code. No LOINC code is
+  invented.
+- **3 STATE definitions** — `sleep-stage`, `exercise-session` and
+  `menstrual-flow` declare `value_type: "state"` and their `allowed_states`
+  inline (the catalogue importer reads `allowed_states` there); they carry no
+  unit and no numeric reference ranges.
+- **18 state rows** — 4 sleep stages, 11 exercise types, 3 menstrual-flow
+  levels, all in `biomarker_states` under the app-owned
+  `urn:uuid:health-assistant:custom-state` system (no third-party term).
 
 ## IPS extract coverage
 

@@ -36,8 +36,11 @@ terms follow.
    LOINC display name is carried with any extracted LOINC code. LOINC codes are
    carried on our items; the pack-level notice is the attribution because the
    app's `BiomarkerCreate` schema has no per-item attribution field. The pack
-   keeps the 10 LOINC biomarker codes; the four former `LP…` panel identities
-   are dropped and are no longer concept identities.
+   keeps the 11 LOINC biomarker codes; the four former `LP…` panel identities
+   are dropped and are no longer concept identities. Every other catalog
+   biomarker and every Health Connect state is app-owned content
+   (`custom` / `urn:uuid:health-assistant:custom-state`) and carries no
+   third-party term.
 
 3. ICD-10-CM
    Licence: CMS/NCHS public domain, with the CDC conditions of use.
