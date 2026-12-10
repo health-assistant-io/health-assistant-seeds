@@ -1,0 +1,137 @@
+{
+  "contract": "seed-pack-digest-report",
+  "schema": 1,
+  "pack": {
+    "id": "health-core-catalog",
+    "version": "1.1.0",
+    "path": "packs/neuronection/health-core-catalog",
+    "role": "catalog",
+    "scope": "system",
+    "priority": 0
+  },
+  "digests": {
+    "published_digest": "sha256:59b4bd673339c7d8f7205632cd6bcf2cba8e526dbf3725d5949e2c9a38f32be2",
+    "derived_digest": "sha256:59b4bd673339c7d8f7205632cd6bcf2cba8e526dbf3725d5949e2c9a38f32be2",
+    "derived_manifest": {
+      "scope": "system",
+      "priority": 0
+    }
+  },
+  "item_files": [
+    {
+      "path": "items/concepts/concepts.json",
+      "sha256": "cf9a8e436488fe9751ac9016355c851282190efb63463b6ecc77c86b6911d6e0"
+    },
+    {
+      "path": "items/diseases/diseases.json",
+      "sha256": "d7621b9a6c3f190c7eabe284336e7a9ef4b4c78ba1ebb442704bb3caee2c54d0"
+    },
+    {
+      "path": "items/medications/medications.json",
+      "sha256": "06dece39e8b17c60190119fbe384f323f10023b632a36f7b21b1150c7d15eccf"
+    },
+    {
+      "path": "items/vaccines/vaccines.json",
+      "sha256": "d43dd5898b3492c4ed81ddd5ca747e8fe64abb19b34c98e808776de0954836b9"
+    },
+    {
+      "path": "items/clinical_event_types/clinical_event_types.json",
+      "sha256": "5ca2929f2b2ad22092860b2615b42a7d5ed7d91fd72204a8c6d89290a6dc11ec"
+    },
+    {
+      "path": "items/allergies/allergies.json",
+      "sha256": "d4b4c0772958e2eb7787fc338bafe39249d675d1c56202ac968b8315e7c5561a"
+    },
+    {
+      "path": "items/anatomy_structures/anatomy_structures.json",
+      "sha256": "38331d2d0e11a768eb0cd8395125a96f16b94723bbab2509850b00b3efc7b7ae"
+    },
+    {
+      "path": "items/biomarker_states/biomarker_states.json",
+      "sha256": "bfcae8d91a4be1035d52f331adb85946fc587cd69d383b61a408c20b2ceaadb2"
+    },
+    {
+      "path": "items/default_catalog/default_catalog.json",
+      "sha256": "cebf7de36ed6c516eef2ef9e141c9e355c8eaa20b0e2ed02871aef96f0e36d21"
+    },
+    {
+      "path": "items/concept_edges/concept_edges.json",
+      "sha256": "761ab7ffc3ef1e6e7f153858632a8360a82c08ec0b15ace6b41416eaa5a6b69f"
+    },
+    {
+      "path": "items/biomarker_panels/biomarker_panels.json",
+      "sha256": "004ebec0719ff4f4480226728dc28ee85d2384b9d296772e3d56748e1c2ce4c2"
+    },
+    {
+      "path": "items/omb_race_ethnicity/omb_race_ethnicity.json",
+      "sha256": "972a67ad037343253c21e3962b8c56f0b17eff1ca81b4c8ad0bd9cef8db71f21"
+    }
+  ],
+  "notices": [
+    {
+      "path": "NOTICE",
+      "sha256": "627bc6a3c382cc7faeec6d2f9f65c3c73ce907d6ee8937463da1286b0feb202f"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES",
+      "sha256": "23c0f3dc0643085b166b5d1e4dc7ba4e837750e5fae7e1f8f5439747833d0a83"
+    }
+  ],
+  "third_party": [
+    {
+      "system": "snomed",
+      "license": "CC-BY-4.0",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "hl7",
+      "license": "CC0-1.0",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "loinc",
+      "license": "LOINC License (Regenstrief Institute)",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "icd10cm",
+      "license": "CMS/NCHS public domain (CDC conditions)",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "cvx",
+      "license": "CDC public domain (CDC conditions)",
+      "notice": "THIRD-PARTY-NOTICES"
+    },
+    {
+      "system": "cdc-race-ethnicity",
+      "license": "CDC public domain (CDC conditions)",
+      "notice": "THIRD-PARTY-NOTICES"
+    }
+  ],
+  "snomed_audit": {
+    "extract": "SNOMED IPS Terminology 2024-12",
+    "references": 57,
+    "unique_codes": 49,
+    "outside_ips": 0,
+    "inactive": 0,
+    "keep": 57,
+    "map": 0,
+    "remove": 0
+  },
+  "change_summary": {
+    "from_version": "1.0.2",
+    "semver_bump": "minor",
+    "semver_basis": "docs/versioning.md: additive items are a minor bump",
+    "item_files_changed": 2,
+    "changed": [
+      "items/default_catalog/default_catalog.json",
+      "items/biomarker_states/biomarker_states.json"
+    ],
+    "min_app_version": {
+      "value": "0.12.2",
+      "reason": "STATE biomarkers with an inline allowed_states list have been importable since app 0.10.0 (commit 9ef2ca2c, first tag v0.10.0), below the pack floor, so the floor does not move."
+    },
+    "note": "1.1.0 adds the Health Connect type map: 13 units, 23 biomarker definitions (20 quantity + 3 state, only resting-heart-rate LOINC-coded) and 18 state rows (4 sleep stages, 11 exercise types, 3 menstrual-flow levels). The 10 other item files and both notices' system lists are unchanged; NOTICE/THIRD-PARTY-NOTICES only move the LOINC count from 10 to 11 and name the app-owned custom system. default_catalog is 20 units + 33 biomarkers, biomarker_states is 40, pack total 451."
+  }
+}

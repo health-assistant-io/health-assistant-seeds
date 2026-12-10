@@ -10,8 +10,8 @@ The **packs** are data only. This repository also carries the validator, the
 terminology lane, CI and docs as tooling; Health Assistant never executes
 repository content.
 
-> **Status: catalog content (plan 80, P1.3).** `health-core-catalog` v1.0.2 is
-> the real 397-entry catalog generated from the current system seed tree: all 12
+> **Status: catalog content (plan 80, P1.3).** `health-core-catalog` v1.1.0 is
+> the real 451-entry catalog generated from the current system seed tree: all 12
 > health formats, graph edges, panels, vaccine links and the OMB pass-through.
 > It carries the IPS 2024-12 attribution for SNOMED terms; the pinned IPS
 > extract is checked in and the code→PT/FSN coverage report is recorded in
@@ -26,7 +26,7 @@ repository content.
 
 | Pack | Version | Role | Formats | Licence | Items |
 |---|---|---|---|---|---|
-| `health-core-catalog` | 1.0.2 | `catalog` | all 12 health formats (v1) | CC-BY-4.0 | 397 curated entries |
+| `health-core-catalog` | 1.1.0 | `catalog` | all 12 health formats (v1) | CC-BY-4.0 | 451 curated entries |
 
 The pack lives at `packs/neuronection/health-core-catalog/`; the root index is
 `seed-repo.json`.
@@ -88,9 +88,9 @@ The layout is versioned on three axes — repo `schemaVersion`, pack
 | `clinical_event_types` | v1 — 9 entries |
 | `anatomy_structures` | v1 — 54 entries |
 | `concept_edges` | v1 — 129 edges between our concepts |
-| `biomarker_states` | v1 — 22 states |
+| `biomarker_states` | v1 — 40 states |
 | `biomarker_panels` | v1 — 7 panel memberships |
-| `default_catalog` | v1 — 7 units + 10 biomarkers |
+| `default_catalog` | v1 — 20 units + 33 biomarkers |
 | `omb_race_ethnicity` | v1 — OMB pass-through (5 races, 2 ethnicities, 17 languages) |
 
 Per-format docs are being completed in P1.4; the rule table in

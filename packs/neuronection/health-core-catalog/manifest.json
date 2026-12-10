@@ -1,7 +1,7 @@
 {
   "id": "health-core-catalog",
   "schema_version": "1.0",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "role": "catalog",
   "license": "CC-BY-4.0",
   "scope": "system",
@@ -39,11 +39,11 @@
     },
     {
       "path": "items/biomarker_states/biomarker_states.json",
-      "sha256": "ed636c770519961144bb52b2cc485b3fa50f4ac4481b9f11e3dbcb15456c6257"
+      "sha256": "bfcae8d91a4be1035d52f331adb85946fc587cd69d383b61a408c20b2ceaadb2"
     },
     {
       "path": "items/default_catalog/default_catalog.json",
-      "sha256": "302386a53f1674b117e507f7d66c11f25c81a2b85b393fb6373738306c9eb946"
+      "sha256": "cebf7de36ed6c516eef2ef9e141c9e355c8eaa20b0e2ed02871aef96f0e36d21"
     },
     {
       "path": "items/concept_edges/concept_edges.json",
@@ -61,11 +61,11 @@
   "notices": [
     {
       "path": "NOTICE",
-      "sha256": "c5ded70e0aefbbe35324dbec5e3fbc2fec9bf0de6d45971903e23a1059e3d128"
+      "sha256": "627bc6a3c382cc7faeec6d2f9f65c3c73ce907d6ee8937463da1286b0feb202f"
     },
     {
       "path": "THIRD-PARTY-NOTICES",
-      "sha256": "f08dc4c75f38f64b3a00f591fcef484109b568d0ba140beb29d67436a7f20b5a"
+      "sha256": "23c0f3dc0643085b166b5d1e4dc7ba4e837750e5fae7e1f8f5439747833d0a83"
     }
   ],
   "third_party": [
