@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://neuronection.com/contracts/item-envelope.schema.json",
   "title": "Seed pack item envelope",
-  "description": "Family contract: every item file is one envelope. metadata.format + metadata.format_version identify the per-product item format; items are validated by that format's rule table (rules/<product>.json), never by this schema. Unknown metadata keys are tolerated for forward compatibility; unknown item keys follow the format's declared policy.",
+  "description": "Family contract (ADR-0078): every item file is one envelope. metadata.format + metadata.format_version identify the per-product item format; items are validated by that format's rule table (rules/<product>.json), never by this schema. Unknown metadata keys are tolerated for forward compatibility; unknown item keys follow the format's declared policy.",
   "type": "object",
   "required": [
     "metadata",

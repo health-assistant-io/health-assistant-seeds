@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://neuronection.com/contracts/seed-repo.schema.json",
   "title": "Seed repository index",
-  "description": "Family contract for the root seed-repo.json of a seed repository: discovery, publisher identity and per-pack digests. Packs are data only; the index is never executed.",
+  "description": "Family contract (ADR-0078) for the root seed-repo.json of a seed repository: discovery, publisher identity and per-pack digests. Packs are data only; the index is never executed.",
   "type": "object",
   "required": ["schemaVersion", "kind", "publisher", "packs"],
   "additionalProperties": false,
@@ -15,7 +15,7 @@
     "kind": {
       "type": "string",
       "enum": ["seed-repo", "career-seed-repo"],
-      "description": "Repository kind. 'career-seed-repo' is the legacy spelling and stays accepted for existing repositories."
+      "description": "Repository kind. 'career-seed-repo' is the pre-ADR-0078 spelling and stays accepted for existing repositories."
     },
     "publisher": {
       "type": "object",

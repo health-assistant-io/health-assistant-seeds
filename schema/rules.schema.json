@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://neuronection.com/contracts/seed-repo-rules.schema.json",
   "title": "Per-product seed item rule table",
-  "description": "Family contract for rules/<product>.json: the declared, data-only description of a product's item formats. The core (index/manifest/digest/derive) is never delegated to a rule table; a bounded rules/<product>.mjs may add per-item checks JSON cannot express.",
+  "description": "Family contract (ADR-0078) for rules/<product>.json: the declared, data-only description of a product's item formats. The core (index/manifest/digest/derive) is never delegated to a rule table; a bounded rules/<product>.mjs may add per-item checks JSON cannot express.",
   "type": "object",
   "required": [
     "contract",
