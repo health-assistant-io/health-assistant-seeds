@@ -1,6 +1,6 @@
 # Health Assistant Seed Repository Contract — v1
 
-**Status:** v1 (ADR-0078, plan 80), stable-by-design
+**Status:** v1, stable-by-design
 **Applies to:** `health-assistant-io/health-assistant-seeds` and any third-party
 seed repository a Health Assistant instance can add.
 **Normative words:** MUST / MUST NOT / SHOULD per RFC 2119.
@@ -24,7 +24,7 @@ repo change:
 | Level | Field | Owner | Change rule |
 |---|---|---|---|
 | Repository layout | `seed-repo.json` → `schemaVersion` (integer) | This contract | Breaking layout changes bump it; the app refuses unknown majors |
-| Pack envelope | `manifest.json` → `schema_version` (`"1.0"`) | Family seed-pack contract (ADR-0056) | New pack format = new major; app refuses unknown |
+| Pack envelope | `manifest.json` → `schema_version` (`"1.0"`) | Family seed-pack contract | New pack format = new major; app refuses unknown |
 | Item format | item envelope → `format` + `format_version` | `rules/health.json` + the app adapter | New format = new key/version; unknown formats are stored but not applied |
 | Pack content | `manifest.json` → `version` | Publisher | Semver content change |
 
@@ -154,7 +154,7 @@ The same index is valid when served over HTTPS (`GET /seed-repo.json`).
 
 ## 3. Pack manifest
 
-The pack manifest is the family seed-pack manifest (ADR-0056):
+The pack manifest is the family seed-pack manifest:
 
 ```json
 {
